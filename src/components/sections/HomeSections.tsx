@@ -74,7 +74,7 @@ export function HeroSection() {
             {pillars.map((item) => (
               <li
                 key={item}
-                className="border border-white/10 bg-white/5 px-3 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-slate-200 uppercase"
+                className="glass-card rounded-xl px-3 py-3 text-[11px] font-semibold tracking-[0.12em] text-slate-100 uppercase"
               >
                 {item}
               </li>
@@ -117,12 +117,15 @@ export function IntroSection() {
         />
         <div className="grid gap-5">
           {points.map((point) => (
-            <article key={point.title} className="flex gap-5 border-l-2 border-accent/80 bg-mist/70 py-5 pl-5 pr-4">
-              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-navy text-cyan">
+            <article
+              key={point.title}
+              className="surface-card surface-card-hover flex gap-5 rounded-2xl border-l-4 border-l-accent py-5 pl-5 pr-5"
+            >
+              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-cyan shadow-[0_12px_24px_rgb(11_18_32_/_0.25)]">
                 <Icon name={point.icon} className="h-5 w-5" />
               </span>
               <div>
-                <h3 className="text-lg font-semibold text-navy">{point.title}</h3>
+                <h3 className="text-lg font-bold text-navy">{point.title}</h3>
                 <p className="mt-2 text-sm leading-7 text-muted">{point.text}</p>
               </div>
             </article>
@@ -222,12 +225,9 @@ export function WhySection() {
         />
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {whyLognira.map((item) => (
-            <article
-              key={item.title}
-              className="rounded-xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition hover:border-cyan/30 hover:bg-white/8"
-            >
-              <div className="h-px w-10 bg-cyan/70" aria-hidden="true" />
-              <h3 className="mt-5 text-lg font-semibold text-white">{item.title}</h3>
+            <article key={item.title} className="glass-card glass-card-hover rounded-2xl p-7">
+              <div className="h-1 w-10 rounded-full bg-gradient-to-r from-cyan to-accent" aria-hidden="true" />
+              <h3 className="mt-5 text-lg font-bold text-white">{item.title}</h3>
               <p className="mt-3 text-sm leading-7 text-slate-300">{item.description}</p>
             </article>
           ))}
