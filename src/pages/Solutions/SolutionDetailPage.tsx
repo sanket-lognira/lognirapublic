@@ -50,6 +50,11 @@ export function SolutionDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">
             {solution.showcase === "ppe" ? "Safety monitoring demonstration" : "Product view"}
           </h2>
+          <p className="mt-4 max-w-3xl text-base leading-7 text-muted">
+            {solution.showcase === "ppe"
+              ? "A sample operations panel showing how camera checks, alerts and weekly trends can appear for a worksite supervisor."
+              : "A detailed sample workspace for this offering — including extracted fields, checks and review steps — so you can see how the product is meant to be used."}
+          </p>
           <div className="mt-8">
             {solution.showcase === "ppe" ? <PpeDashboard /> : <ProductShowcase kind={solution.showcase} />}
           </div>
