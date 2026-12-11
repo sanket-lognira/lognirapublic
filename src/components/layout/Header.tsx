@@ -30,7 +30,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line/70 bg-white/90 shadow-[0_1px_0_rgb(15_23_42_/_0.02)] backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
         <Link to="/" aria-label="Lognira IT Solutions, home" className="shrink-0 rounded-md">
           <Logo />
         </Link>

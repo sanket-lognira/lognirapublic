@@ -19,15 +19,15 @@ export function CtaBand({
   secondaryLabel = "Request a Consultation",
 }: CtaBandProps) {
   return (
-    <section className="bg-navy-2">
-      <Container className="py-14 sm:py-16">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:gap-16">
-          <div className="min-w-0 max-w-2xl flex-1">
-            <p className="eyebrow text-cyan">Next step</p>
-            <h2 className="mt-4 text-balance text-3xl font-semibold text-white sm:text-4xl">{title}</h2>
-            <p className="mt-4 text-base leading-8 text-slate-300 sm:text-lg">{description}</p>
-          </div>
-          <div className="flex shrink-0 flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
+    <section className="bg-mist">
+      <Container className="py-10 sm:py-12">
+        <div className="w-full rounded-2xl bg-navy px-6 py-8 sm:px-10 sm:py-10">
+          <p className="eyebrow text-cyan">Next step</p>
+          <h2 className="mt-3 max-w-3xl text-balance text-3xl font-semibold text-white sm:text-[2.5rem] sm:leading-tight">
+            {title}
+          </h2>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-300">{description}</p>
+          <div className="mt-7 flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap">
             <ButtonLink to={primaryTo} variant="light">
               {primaryLabel}
             </ButtonLink>
