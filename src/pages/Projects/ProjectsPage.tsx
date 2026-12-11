@@ -27,7 +27,7 @@ export function ProjectsPage() {
       <section className="bg-white py-16">
         <Container className="grid gap-6 md:grid-cols-2">
           {projects.map((project) => (
-            <article key={project.slug} className="overflow-hidden rounded-2xl border border-slate-200 shadow-sm">
+            <article key={project.slug} className="overflow-hidden surface-card rounded-xl">
               <SafeImage src={images[project.image]} alt={project.imageAlt} className="aspect-[16/9] w-full object-cover" />
               <div className="p-6">
                 <h2 className="text-xl font-semibold text-navy">{project.title}</h2>

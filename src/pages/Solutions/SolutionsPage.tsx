@@ -25,15 +25,15 @@ export function SolutionsPage() {
         image="solutionTraffic"
         imageAlt="Aerial view of a highway interchange"
       />
-      <section className="bg-white py-16">
+      <section className="bg-mist py-20">
         <Container className="grid gap-6 md:grid-cols-2">
           {solutions.map((solution) => (
-            <article key={solution.slug} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <article key={solution.slug} className="surface-card surface-card-hover overflow-hidden rounded-xl">
               <SafeImage src={images[solution.image]} alt={solution.imageAlt} className="aspect-[16/9] w-full object-cover" />
-              <div className="p-6">
-                <h2 className="text-xl font-semibold text-navy">{solution.navLabel}</h2>
-                <p className="mt-3 text-sm leading-6 text-muted">{solution.summary}</p>
-                <Link to={`/solutions/${solution.slug}`} className="mt-4 inline-flex text-sm font-semibold text-accent">
+              <div className="p-6 sm:p-7">
+                <h2 className="text-xl font-semibold text-navy sm:text-2xl">{solution.navLabel}</h2>
+                <p className="mt-3 text-sm leading-7 text-muted">{solution.summary}</p>
+                <Link to={`/solutions/${solution.slug}`} className="mt-5 inline-flex text-sm font-semibold text-accent">
                   View Solution
                 </Link>
               </div>
@@ -41,13 +41,13 @@ export function SolutionsPage() {
           ))}
         </Container>
       </section>
-      <section className="bg-mist py-16">
+      <section className="bg-white py-20">
         <Container>
-          <h2 className="text-3xl font-semibold text-navy">Computer vision capabilities</h2>
-          <p className="mt-4 max-w-3xl text-base leading-7 text-muted">
+          <h2 className="text-3xl font-semibold tracking-tight text-navy sm:text-4xl">Computer vision capabilities</h2>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-muted">
             A closer look at vision use cases. PPE detection opens the full workplace-safety solution. The others open a dedicated page.
           </p>
-          <div className="mt-8">
+          <div className="mt-10">
             <VisionGrid />
           </div>
         </Container>

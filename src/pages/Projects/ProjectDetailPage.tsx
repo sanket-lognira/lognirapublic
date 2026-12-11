@@ -35,7 +35,7 @@ export function ProjectDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">What the offering covers</h2>
           <ul className="mt-8 grid gap-4 md:grid-cols-2">
             {project.focus.map((item) => (
-              <li key={item} className="rounded-2xl bg-white px-5 py-4 text-sm font-medium text-ink shadow-sm">
+              <li key={item} className="rounded-xl border border-line bg-white px-5 py-4 text-sm font-medium text-ink">
                 {item}
               </li>
             ))}
@@ -43,7 +43,7 @@ export function ProjectDetailPage() {
           <h2 className="mt-12 text-3xl font-semibold text-navy">Where it fits</h2>
           <ul className="mt-6 flex flex-wrap gap-3">
             {project.sectors.map((sector) => (
-              <li key={sector} className="rounded-full bg-white px-4 py-2 text-sm text-ink shadow-sm">
+              <li key={sector} className="rounded-md border border-line bg-white px-4 py-2 text-sm text-ink">
                 {sector}
               </li>
             ))}

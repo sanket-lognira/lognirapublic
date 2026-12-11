@@ -18,11 +18,26 @@ export function SectionHeading({
   return (
     <div className={cn("max-w-3xl", align === "center" && "mx-auto text-center")}>
       {eyebrow ? (
-        <p className="text-sm font-semibold tracking-[0.14em] text-cyan uppercase">{eyebrow}</p>
+        <p className={cn("eyebrow", light ? "text-cyan" : "text-accent", align === "center" && "justify-center")}>
+          {eyebrow}
+        </p>
       ) : null}
-      <h2 className={cn("mt-3 text-3xl font-semibold sm:text-4xl", light ? "text-white" : "text-navy")}>{title}</h2>
+      <h2
+        className={cn(
+          "mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1]",
+          light ? "text-white" : "text-navy",
+        )}
+      >
+        {title}
+      </h2>
       {description ? (
-        <p className={cn("mt-4 text-base leading-7 sm:text-lg", light ? "text-slate-300" : "text-muted")}>
+        <p
+          className={cn(
+            "mt-5 max-w-2xl text-base leading-8 sm:text-lg",
+            light ? "text-slate-300" : "text-muted",
+            align === "center" && "mx-auto",
+          )}
+        >
           {description}
         </p>
       ) : null}

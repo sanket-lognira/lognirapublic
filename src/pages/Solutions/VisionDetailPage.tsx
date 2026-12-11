@@ -41,7 +41,7 @@ export function VisionDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">Business benefits</h2>
           <ul className="mt-8 grid gap-4 md:grid-cols-3">
             {item.benefits.map((benefit) => (
-              <li key={benefit} className="rounded-2xl border border-slate-200 px-5 py-4 text-sm leading-6 text-ink">
+              <li key={benefit} className="rounded-xl border border-line px-5 py-4 text-sm leading-6 text-ink">
                 {benefit}
               </li>
             ))}

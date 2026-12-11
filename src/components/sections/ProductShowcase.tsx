@@ -128,7 +128,7 @@ function TenderView() {
   return (
     <ul className="grid gap-3 md:grid-cols-2">
       {items.map(([title, state]) => (
-        <li key={title} className="rounded-2xl border border-slate-200 p-4">
+        <li key={title} className="rounded-xl border border-line p-4">
           <p className="font-medium text-navy">{title}</p>
           <p className="mt-1 text-sm text-muted">{state} · sample tender</p>
         </li>
@@ -164,7 +164,7 @@ function MaintenanceView() {
         ["Conveyor 2", "Stable", "No sample anomaly in the selected window."],
         ["Pump 4", "Plan", "Recommendation: inspect during the next window."],
       ].map(([name, state, note]) => (
-        <article key={name} className="rounded-2xl border border-slate-200 p-4">
+        <article key={name} className="rounded-xl border border-line p-4">
           <h3 className="font-semibold text-navy">{name}</h3>
           <p className="mt-1 text-sm font-medium text-accent">{state}</p>
           <p className="mt-2 text-sm text-muted">{note}</p>

@@ -66,7 +66,7 @@ export function ServiceDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">Related solutions</h2>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {related.map((item) => (
-              <Link key={item.slug} to={`/solutions/${item.slug}`} className="rounded-2xl border border-slate-200 p-5 hover:border-accent">
+              <Link key={item.slug} to={`/solutions/${item.slug}`} className="rounded-xl border border-line p-5 hover:border-accent">
                 <h3 className="text-lg font-semibold text-navy">{item.navLabel}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted">{item.summary}</p>
               </Link>

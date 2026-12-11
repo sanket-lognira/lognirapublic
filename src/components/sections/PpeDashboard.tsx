@@ -86,7 +86,7 @@ export function PpeDashboard() {
           </div>
         </div>
         <div className="space-y-4">
-          <div className="rounded-2xl border border-slate-200 p-4">
+          <div className="rounded-xl border border-line p-4">
             <h3 className="text-sm font-semibold text-navy">Selected worker · sample PPE status</h3>
             <ul className="mt-3 space-y-2">
               {checks.map((check) => (
@@ -97,7 +97,7 @@ export function PpeDashboard() {
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-slate-200 p-4">
+          <div className="rounded-xl border border-line p-4">
             <h3 className="text-sm font-semibold text-navy">Alert history · sample</h3>
             <ul className="mt-3 space-y-3">
               {alerts.map((alert) => (
@@ -108,7 +108,7 @@ export function PpeDashboard() {
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-slate-200 p-4">
+          <div className="rounded-xl border border-line p-4">
             <h3 className="text-sm font-semibold text-navy">Camera availability · sample</h3>
             <ul className="mt-3 space-y-2 text-sm">
               {cameras.map((camera) => (
@@ -128,7 +128,7 @@ export function PpeDashboard() {
 function Stat({ label, value, note, tone }: { label: string; value: string; note: string; tone?: "green" | "red" }) {
   const valueClass = tone === "green" ? "text-emerald-700" : tone === "red" ? "text-red-700" : "text-navy";
   return (
-    <div className="rounded-2xl border border-slate-200 p-4">
+    <div className="rounded-xl border border-line p-4">
       <p className="text-sm text-muted">{label}</p>
       <p className={`mt-1 text-3xl font-semibold ${valueClass}`}>{value}</p>
       <p className="text-xs text-muted">{note}</p>
@@ -151,7 +151,7 @@ export function PpeExtraCards() {
   return (
     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {extraCards.map((card) => (
-        <article key={card.title} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <article key={card.title} className="overflow-hidden surface-card rounded-xl">
           <SafeImage src={card.image} alt={card.alt} className="aspect-[16/10] w-full object-cover" />
           <h3 className="p-4 text-base font-semibold text-navy">{card.title}</h3>
         </article>

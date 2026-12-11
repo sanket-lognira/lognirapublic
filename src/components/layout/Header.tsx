@@ -29,32 +29,32 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-white/90 shadow-[0_1px_0_rgb(15_23_42_/_0.02)] backdrop-blur-xl">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
         <Link to="/" aria-label="Lognira IT Solutions, home" className="shrink-0 rounded-md">
           <Logo />
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
           {mainNav.map((item) =>
             item.children ? (
               <div key={item.label} className="group relative">
                 <Link
                   to={item.to}
                   className={cn(
-                    "inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium",
-                    isCurrent(location.pathname, item.to) ? "text-accent" : "text-ink hover:text-accent",
+                    "inline-flex items-center gap-1 rounded-md px-3 py-2 text-[13px] font-medium tracking-wide transition",
+                    isCurrent(location.pathname, item.to) ? "text-accent" : "text-ink/85 hover:text-accent",
                   )}
                   aria-haspopup="true"
                 >
                   {item.label}
-                  <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                  <ChevronDown className="h-3.5 w-3.5 opacity-70" aria-hidden="true" />
                 </Link>
-                <div className="invisible absolute left-0 top-full z-20 w-[34rem] pt-2 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                  <div className="grid grid-cols-2 gap-1 rounded-xl border border-slate-200 bg-white p-3 shadow-lg">
+                <div className="invisible absolute left-0 top-full z-20 w-[36rem] pt-3 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                  <div className="grid grid-cols-2 gap-1 rounded-xl border border-line bg-white p-3 shadow-[0_24px_48px_rgb(15_23_42_/_0.12)] ring-1 ring-navy/5">
                     <Link
                       to={item.to}
-                      className="col-span-2 rounded-lg px-3 py-2 text-sm font-semibold text-navy hover:bg-mist"
+                      className="col-span-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-navy hover:bg-mist"
                     >
                       View all {item.label.toLowerCase()}
                     </Link>
@@ -62,7 +62,7 @@ export function Header() {
                       <Link
                         key={child.to}
                         to={child.to}
-                        className="rounded-lg px-3 py-2 text-sm text-ink hover:bg-mist hover:text-accent"
+                        className="rounded-lg px-3 py-2.5 text-sm text-ink/90 transition hover:bg-mist hover:text-accent"
                       >
                         {child.label}
                       </Link>
@@ -76,8 +76,8 @@ export function Header() {
                 to={item.to}
                 className={({ isActive }) =>
                   cn(
-                    "rounded-md px-3 py-2 text-sm font-medium",
-                    isActive ? "text-accent" : "text-ink hover:text-accent",
+                    "rounded-md px-3 py-2 text-[13px] font-medium tracking-wide transition",
+                    isActive ? "text-accent" : "text-ink/85 hover:text-accent",
                   )
                 }
                 end={item.to === "/"}
@@ -89,12 +89,12 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <ButtonLink to="/contact" className="hidden sm:inline-flex">
+          <ButtonLink to="/contact" className="hidden min-h-11 px-5 py-2.5 sm:inline-flex">
             Get a Quote
           </ButtonLink>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 text-navy lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-line text-navy lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-navigation"
             onClick={() => setOpen((value) => !value)}
@@ -106,11 +106,11 @@ export function Header() {
       </div>
 
       {open ? (
-        <div id="mobile-navigation" className="border-t border-slate-200 bg-white lg:hidden">
+        <div id="mobile-navigation" className="border-t border-line bg-white lg:hidden">
           <nav aria-label="Mobile" className="max-h-[calc(100vh-4.5rem)] overflow-y-auto px-4 py-4">
             {mainNav.map((item) =>
               item.children ? (
-                <div key={item.label} className="border-b border-slate-100 py-2">
+                <div key={item.label} className="border-b border-mist-2 py-2">
                   <button
                     type="button"
                     className="flex w-full items-center justify-between py-2 text-left text-base font-medium text-navy"
@@ -137,7 +137,7 @@ export function Header() {
                 <NavLink
                   key={item.label}
                   to={item.to}
-                  className="block border-b border-slate-100 py-3 text-base font-medium text-navy"
+                  className="block border-b border-mist-2 py-3 text-base font-medium text-navy"
                   end={item.to === "/"}
                 >
                   {item.label}

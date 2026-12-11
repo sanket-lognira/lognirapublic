@@ -72,7 +72,7 @@ export function SolutionDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">Industry applications</h2>
           <ul className="mt-8 flex flex-wrap gap-3">
             {solution.applications.map((item) => (
-              <li key={item} className="rounded-full border border-slate-200 px-4 py-2 text-sm text-ink">
+              <li key={item} className="rounded-md border border-line bg-mist px-4 py-2 text-sm text-ink">
                 {item}
               </li>
             ))}
@@ -84,7 +84,7 @@ export function SolutionDetailPage() {
           <h2 className="text-3xl font-semibold text-navy">Related solutions</h2>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {related.map((item) => (
-              <Link key={item.slug} to={`/solutions/${item.slug}`} className="rounded-2xl bg-white p-5 shadow-sm">
+              <Link key={item.slug} to={`/solutions/${item.slug}`} className="surface-card rounded-xl p-5">
                 <h3 className="text-lg font-semibold text-navy">{item.navLabel}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted">{item.summary}</p>
               </Link>
