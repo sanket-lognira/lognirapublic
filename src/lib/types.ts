@@ -21,7 +21,6 @@ export type IconName =
   | "shield"
   | "invoice"
   | "messages"
-  | "traffic"
   | "network"
   | "wrench"
   | "presentation";
@@ -72,7 +71,6 @@ export type Industry = {
 export type ShowcaseKey =
   | "invoice"
   | "copilot"
-  | "traffic"
   | "ppe"
   | "tender"
   | "network"

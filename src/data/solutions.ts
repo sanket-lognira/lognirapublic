@@ -74,41 +74,6 @@ export const solutions: Solution[] = [
     },
   },
   {
-    slug: "intelligent-traffic-management",
-    title: "Intelligent Traffic Management",
-    navLabel: "Intelligent Traffic Management",
-    summary: "Give traffic operations a live view of vehicles, incidents and cameras without waiting for a call from the road.",
-    description:
-      "A traffic operations solution that uses computer vision and video analytics to support road safety, incident awareness and day-to-day network management.",
-    overview:
-      "Traffic teams are asked to act on what cameras already see. Intelligent Traffic Management is designed to read plates, classify and count vehicles, and raise wrong-way movement, stalled vehicles and other incidents for an operator. It is an operational aid for the people who run the road, not a replacement for them.",
-    image: "solutionTraffic",
-    imageAlt: "Aerial view of a highway interchange with moving traffic",
-    icon: "traffic",
-    capabilities: [
-      { title: "ANPR", description: "Number plates read to support access, enforcement and tolling workflows." },
-      { title: "Vehicle classification", description: "Vehicle types distinguished so counts are useful for operations." },
-      { title: "Vehicle counting", description: "Volumes observed across lanes and time, not only in a manual sample." },
-      { title: "Wrong-way detection", description: "Travel against the permitted direction is raised for immediate review." },
-      { title: "Stalled vehicle detection", description: "A stopped vehicle on a live lane is brought to the operator." },
-      { title: "Incident analytics", description: "Patterns in alerts help planning as well as the current shift." },
-      { title: "CCTV monitoring", description: "Camera feeds and their availability sit in the same operational view." },
-    ],
-    benefits: [
-      { title: "Sooner incident awareness", description: "Operators see a visible problem closer to when it starts." },
-      { title: "Better use of existing cameras", description: "Footage contributes during the shift, not only after an inquiry." },
-      { title: "Counts you can plan with", description: "Classification and volume support operations and investment discussions." },
-      { title: "One view for the control room", description: "Plates, incidents and camera status are not three separate tools." },
-    ],
-    applications: ["Road operators", "City traffic departments", "Tolling operations", "Campus and industrial access roads"],
-    related: ["ppe-detection", "ai-network-monitoring", "ai-business-intelligence"],
-    showcase: "traffic",
-    seo: {
-      title: "Intelligent Traffic Management",
-      description: "ANPR, vehicle classification and counting, wrong-way and stalled-vehicle detection, incident analytics and CCTV monitoring.",
-    },
-  },
-  {
     slug: "ppe-detection",
     title: "AI-Powered PPE Detection & Workplace Safety Monitoring",
     navLabel: "PPE Detection & Workplace Safety",
@@ -141,7 +106,7 @@ export const solutions: Solution[] = [
       { title: "Existing cameras gain a job", description: "Sites use the views they already record." },
     ],
     applications: ["Manufacturing plants", "Construction sites", "Warehouses", "Industrial yards"],
-    related: ["intelligent-traffic-management", "predictive-maintenance", "ai-tender-analysis"],
+    related: ["predictive-maintenance", "ai-tender-analysis", "ai-network-monitoring"],
     showcase: "ppe",
     seo: {
       title: "AI-Powered PPE Detection & Workplace Safety Monitoring",
@@ -211,7 +176,7 @@ export const solutions: Solution[] = [
       { title: "A single operational list", description: "Devices, links and status live together." },
     ],
     applications: ["Enterprise IT", "Telecom operations", "Multi-site businesses", "Managed infrastructure teams"],
-    related: ["predictive-maintenance", "ai-business-intelligence", "intelligent-traffic-management"],
+    related: ["predictive-maintenance", "ai-business-intelligence", "ppe-detection"],
     showcase: "network",
     seo: {
       title: "AI Network Monitoring",

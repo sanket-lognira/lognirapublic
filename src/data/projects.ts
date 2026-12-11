@@ -34,22 +34,6 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "intelligent-traffic-management",
-    title: "Intelligent Traffic Management",
-    summary: "An operations view of vehicles, plates and incidents for teams who run roads.",
-    overview:
-      "This project describes a traffic solution Lognira designs for operators who already have cameras and need a clearer view of flow and incidents. It covers plate reads, classification, counts and operator alerts. It does not claim that a particular road network is live on this system.",
-    image: "solutionTraffic",
-    imageAlt: "Aerial photograph of a highway interchange",
-    focus: ["ANPR", "Vehicle classification", "Incident cues", "Camera availability"],
-    sectors: ["Road operations", "Tolling", "City traffic"],
-    solutionSlug: "intelligent-traffic-management",
-    seo: {
-      title: "Project: Intelligent Traffic Management",
-      description: "A traffic operations offering for plate reads, vehicle counts and incident awareness from road cameras.",
-    },
-  },
-  {
     slug: "ppe-detection",
     title: "PPE Detection & Workplace Safety",
     summary: "A safety monitoring offering for helmets, vests and related compliance on industrial sites.",

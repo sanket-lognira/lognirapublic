@@ -275,7 +275,7 @@ export const articles: Article[] = [
       },
     ],
     related: [
-      { label: "Intelligent Traffic Management", to: "/solutions/intelligent-traffic-management" },
+      { label: "Computer Vision services", to: "/services/computer-vision" },
       { label: "Transportation", to: "/industries/transportation" },
     ],
     seo: {

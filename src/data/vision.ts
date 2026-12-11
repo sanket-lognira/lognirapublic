@@ -29,8 +29,8 @@ export const visionSolutions: VisionSolution[] = [
       "A passage record that operations and investigations can share.",
       "Uncertain reads are visible rather than silently accepted.",
     ],
-    relatedHref: "/solutions/intelligent-traffic-management",
-    relatedLabel: "Intelligent Traffic Management",
+    relatedHref: "/services/computer-vision",
+    relatedLabel: "Computer Vision services",
     seo: {
       title: "ANPR & Vehicle Recognition",
       description: "Automatic number plate recognition and vehicle reads for access, tolling and traffic operations, with uncertain results held for review.",
@@ -133,8 +133,8 @@ export const visionSolutions: VisionSolution[] = [
       "Staffing can follow the actual busy periods.",
       "Safety teams see when a space is building up.",
     ],
-    relatedHref: "/solutions/intelligent-traffic-management",
-    relatedLabel: "Intelligent Traffic Management",
+    relatedHref: "/services/computer-vision",
+    relatedLabel: "Computer Vision services",
     seo: {
       title: "Crowd & People Counting",
       description: "Camera-based people counts for occupancy, busy periods and operational thresholds in venues, retail and sites.",
@@ -159,8 +159,8 @@ export const visionSolutions: VisionSolution[] = [
       "Yard and gate rules are easier to supervise.",
       "Briefings can use a specific event.",
     ],
-    relatedHref: "/solutions/intelligent-traffic-management",
-    relatedLabel: "Intelligent Traffic Management",
+    relatedHref: "/services/computer-vision",
+    relatedLabel: "Computer Vision services",
     seo: {
       title: "Vehicle & Pedestrian Safety Detection",
       description: "Camera awareness when vehicles and people share a yard, gate or road space, for operators who need to intervene.",
@@ -237,8 +237,8 @@ export const visionSolutions: VisionSolution[] = [
       "Response starts from a camera, not only a public call.",
       "Reviews use a record of what was seen.",
     ],
-    relatedHref: "/solutions/intelligent-traffic-management",
-    relatedLabel: "Intelligent Traffic Management",
+    relatedHref: "/services/computer-vision",
+    relatedLabel: "Computer Vision services",
     seo: {
       title: "Traffic Incident Detection",
       description: "Wrong-way, stalled-vehicle and flow incident cues from road cameras, confirmed by traffic operators.",

@@ -1,30 +1,3 @@
-export const technologyGroups = [
-  {
-    title: "Artificial Intelligence",
-    items: ["Machine learning", "Natural language processing", "Computer vision", "Retrieval-based assistants", "Predictive models"],
-  },
-  {
-    title: "Backend Development",
-    items: ["ASP.NET Core", "REST APIs", "Microservices", "System integration"],
-  },
-  {
-    title: "Frontend Development",
-    items: ["React", "TypeScript"],
-  },
-  {
-    title: "Cloud",
-    items: ["Microsoft Azure", "Amazon Web Services", "Cloud migration"],
-  },
-  {
-    title: "Databases",
-    items: ["Database design", "SQL Server", "Relational data models"],
-  },
-  {
-    title: "DevOps",
-    items: ["Docker", "Kubernetes", "CI/CD", "Infrastructure monitoring"],
-  },
-] as const;
-
 export const whyLognira = [
   {
     title: "Business-Focused Innovation",

@@ -187,7 +187,7 @@ export const services: Service[] = [
       { title: "A record to review", description: "Snapshots and timestamps support the conversation after an alert." },
       { title: "Cameras put to work", description: "Existing video becomes an operational input, not only an archive." },
     ],
-    relatedSolutions: ["ppe-detection", "intelligent-traffic-management", "predictive-maintenance"],
+    relatedSolutions: ["ppe-detection", "predictive-maintenance", "ai-network-monitoring"],
     seo: {
       title: "Computer Vision & Video Analytics",
       description: "PPE, fire and smoke, intrusion, fall detection, ANPR, vehicle classification, traffic incidents and industrial defect detection.",

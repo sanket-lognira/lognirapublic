@@ -6,7 +6,6 @@ import {
   IntroSection,
   ServicesSection,
   SolutionsSection,
-  TechSection,
   WhySection,
 } from "@/components/sections/HomeSections";
 import { site } from "@/config/site";
@@ -25,7 +24,6 @@ export function HomePage() {
       <IndustriesSection />
       <SolutionsSection />
       <WhySection />
-      <TechSection />
       <CtaBand />
     </>
   );

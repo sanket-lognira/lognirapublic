@@ -13,7 +13,7 @@ export function ProjectsPage() {
     <>
       <Seo
         title={`Projects | ${site.name}`}
-        description="A portfolio of solution offerings Lognira designs, from invoice processing and copilots to safety, traffic and infrastructure monitoring."
+        description="A portfolio of solution offerings Lognira designs, from invoice processing and copilots to safety and infrastructure monitoring."
         path="/projects"
       />
       <PageHero

@@ -19,7 +19,6 @@ export function ProductShowcase({ kind }: { kind: ShowcaseKey }) {
       <div className="p-5 sm:p-6">
         {kind === "invoice" ? <InvoiceView /> : null}
         {kind === "copilot" ? <CopilotView /> : null}
-        {kind === "traffic" ? <TrafficView /> : null}
         {kind === "tender" ? <TenderView /> : null}
         {kind === "network" ? <NetworkView /> : null}
         {kind === "maintenance" ? <MaintenanceView /> : null}
@@ -80,40 +79,6 @@ function CopilotView() {
         The sample agreement states payment within 30 days of an accepted invoice. This answer is drawn from “Facilities agreement — sample document”, section 6. A person should confirm the clause before relying on it.
       </div>
       <p className="text-xs text-muted">Sample conversation. Not connected to a document library.</p>
-    </div>
-  );
-}
-
-function TrafficView() {
-  const rows = [
-    ["ANPR read", "SAMPLE 0001", "Review"],
-    ["Class", "Car", "Counted"],
-    ["Wrong-way", "Lane 2", "Alert"],
-    ["Stalled vehicle", "None in sample", "Clear"],
-  ];
-  return (
-    <div>
-      <h3 className="text-lg font-semibold text-navy">Sample control-room list</h3>
-      <div className="mt-4 overflow-x-auto">
-        <table className="w-full text-left text-sm">
-          <thead>
-            <tr className="border-b border-slate-200 text-muted">
-              <th className="py-2 font-medium">Signal</th>
-              <th className="py-2 font-medium">Sample value</th>
-              <th className="py-2 font-medium">Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row) => (
-              <tr key={row[0]} className="border-b border-slate-100">
-                {row.map((cell) => (
-                  <td key={cell} className="py-3 text-ink">{cell}</td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
     </div>
   );
 }

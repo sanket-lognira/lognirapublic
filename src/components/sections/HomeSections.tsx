@@ -14,7 +14,7 @@ import { site } from "@/config/site";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { solutions } from "@/data/solutions";
-import { technologyGroups, whyLognira } from "@/data/technologies";
+import { whyLognira } from "@/data/technologies";
 
 export function HeroSection() {
   return (
@@ -162,7 +162,7 @@ export function SolutionsSection() {
           <SectionHeading
             eyebrow="Solutions"
             title="Featured AI solutions"
-            description="Flagship offerings for documents, copilots, safety, traffic, infrastructure and decisions."
+            description="Flagship offerings for documents, copilots, safety, infrastructure and decisions."
           />
           <Link
             to="/solutions"
@@ -202,37 +202,6 @@ export function WhySection() {
               <div className="h-px w-10 bg-cyan/70" aria-hidden="true" />
               <h3 className="mt-5 text-lg font-semibold text-white">{item.title}</h3>
               <p className="mt-3 text-sm leading-7 text-slate-300">{item.description}</p>
-            </article>
-          ))}
-        </div>
-      </Container>
-    </section>
-  );
-}
-
-export function TechSection() {
-  return (
-    <section className="bg-white py-24">
-      <Container>
-        <SectionHeading
-          eyebrow="Technology"
-          title="Technology expertise"
-          description="The platforms and practices we use to deliver the services on this site."
-        />
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {technologyGroups.map((group) => (
-            <article key={group.title} className="rounded-xl border border-line bg-mist/60 p-7">
-              <h3 className="text-base font-semibold tracking-tight text-navy">{group.title}</h3>
-              <ul className="mt-5 flex flex-wrap gap-2">
-                {group.items.map((item) => (
-                  <li
-                    key={item}
-                    className="rounded-md border border-line bg-white px-3 py-1.5 text-sm text-ink/90 shadow-[0_1px_2px_rgb(15_23_42_/_0.03)]"
-                  >
-                    {item}
-                  </li>
-                ))}
-              </ul>
             </article>
           ))}
         </div>

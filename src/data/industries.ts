@@ -55,7 +55,7 @@ export const industries: Industry[] = [
     ],
     solutions: [
       { title: "Automatic number plate recognition", description: "Plate reads to support access, tolling and traffic operations." },
-      { title: "Intelligent traffic management", description: "A single operational view of flow, incidents and camera status." },
+      { title: "Incident and flow monitoring", description: "A single operational view of flow, incidents and camera status." },
       { title: "Vehicle classification", description: "Vehicle classes counted for planning and lane operations." },
       { title: "Wrong-way detection", description: "Vehicles travelling against the permitted direction raised for review." },
       { title: "Stalled vehicle detection", description: "Stopped vehicles on a live carriageway brought to an operator." },
@@ -69,10 +69,10 @@ export const industries: Industry[] = [
       "Tolling and access teams work from a structured passage record.",
       "Infrastructure issues are visible alongside the traffic picture.",
     ],
-    relatedSolutions: ["intelligent-traffic-management", "ai-network-monitoring", "ppe-detection"],
+    relatedSolutions: ["ppe-detection", "ai-network-monitoring", "predictive-maintenance"],
     seo: {
       title: "Transportation & Smart Mobility",
-      description: "ANPR, intelligent traffic management, vehicle classification, wrong-way and stalled-vehicle detection, flow analytics and infrastructure monitoring.",
+      description: "ANPR, vehicle classification, wrong-way and stalled-vehicle detection, flow analytics and infrastructure monitoring.",
     },
   },
   {

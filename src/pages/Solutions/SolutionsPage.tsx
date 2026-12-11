@@ -14,7 +14,7 @@ export function SolutionsPage() {
     <>
       <Seo
         title={`Solutions | ${site.name}`}
-        description="AI invoice processing, enterprise copilots, traffic management, PPE detection, tender analysis, network monitoring, predictive maintenance and business intelligence."
+        description="AI invoice processing, enterprise copilots, PPE detection, tender analysis, network monitoring, predictive maintenance and business intelligence."
         path="/solutions"
       />
       <PageHero
