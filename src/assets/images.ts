@@ -42,6 +42,9 @@ import solutionNetwork from "./images/solution-network.webp";
 import solutionPpe from "./images/solution-ppe.webp";
 import solutionTender from "./images/solution-tender.webp";
 import solutionTraffic from "./images/solution-traffic.webp";
+import sampleAgreement from "./images/sample-agreement.webp";
+import sampleInvoice from "./images/sample-invoice.webp";
+import sampleTender from "./images/sample-tender.webp";
 import visionAnpr from "./images/vision-anpr.webp";
 import visionCrowd from "./images/vision-crowd.webp";
 import visionDefect from "./images/vision-defect.webp";
@@ -97,6 +100,9 @@ export const images = {
   solutionPpe,
   solutionTender,
   solutionTraffic,
+  sampleAgreement,
+  sampleInvoice,
+  sampleTender,
   visionAnpr,
   visionCrowd,
   visionDefect,
