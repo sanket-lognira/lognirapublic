@@ -20,9 +20,11 @@ export const site = {
     "AI Solutions | Intelligent Automation | Enterprise Software | Cloud Engineering | Digital Transformation",
   description:
     "Lognira IT empowers businesses through Artificial Intelligence, intelligent automation, enterprise software development and modern cloud technologies. We design and develop scalable digital solutions that simplify complex business challenges, optimize operations and accelerate digital transformation.",
-  email: clean(import.meta.env.VITE_CONTACT_EMAIL),
-  phone: clean(import.meta.env.VITE_CONTACT_PHONE),
-  address: clean(import.meta.env.VITE_CONTACT_ADDRESS),
+  email: clean(import.meta.env.VITE_CONTACT_EMAIL) ?? "info@lognira.com",
+  phone: clean(import.meta.env.VITE_CONTACT_PHONE) ?? "+91 95118 89837",
+  address:
+    clean(import.meta.env.VITE_CONTACT_ADDRESS) ??
+    "101-A1, Park Island, Shastri Nagar, Pune MH, India",
   contactEndpoint: clean(import.meta.env.VITE_CONTACT_ENDPOINT),
   socials,
   ogImagePath: "/images/og-cover.jpg",

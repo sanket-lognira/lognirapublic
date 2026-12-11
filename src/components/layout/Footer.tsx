@@ -14,17 +14,20 @@ export function Footer() {
           <Logo light />
           <p className="mt-6 max-w-xs text-sm leading-7 text-slate-400">{site.secondaryTagline}</p>
           <div className="mt-6 space-y-2 text-sm">
+            {site.address ? <p>{site.address}</p> : null}
+            {site.phone ? (
+              <p>
+                <a className="transition hover:text-white" href={`tel:${site.phone.replace(/\s+/g, "")}`}>
+                  {site.phone}
+                </a>
+              </p>
+            ) : null}
             {site.email ? (
               <p>
                 <a className="transition hover:text-white" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
               </p>
-            ) : null}
-            {site.phone ? <p>{site.phone}</p> : null}
-            {site.address ? <p>{site.address}</p> : null}
-            {!site.email && !site.phone && !site.address ? (
-              <p className="text-slate-500">Business contact details are published here once they are configured.</p>
             ) : null}
           </div>
           {site.socials.length > 0 ? (
