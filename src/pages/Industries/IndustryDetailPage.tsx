@@ -37,9 +37,11 @@ export function IndustryDetailPage() {
         background
       />
       <section className="bg-white py-16">
-        <Container className="max-w-3xl">
-          <h2 className="text-3xl font-semibold text-navy">About this industry</h2>
-          <p className="mt-4 text-base leading-7 text-muted">{industry.description}</p>
+        <Container>
+          <div className="max-w-3xl">
+            <h2 className="text-3xl font-semibold text-navy">About this industry</h2>
+            <p className="mt-4 text-base leading-7 text-muted">{industry.description}</p>
+          </div>
         </Container>
       </section>
       <PointGrid title="Industry challenges" items={industry.challenges} muted />

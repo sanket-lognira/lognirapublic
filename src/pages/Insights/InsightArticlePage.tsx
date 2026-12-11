@@ -47,8 +47,9 @@ export function InsightArticlePage() {
         crumbs={[{ label: "Home", to: "/" }, { label: "Insights", to: "/insights" }, { label: article.title }]}
       />
       <article className="bg-white py-16">
-        <Container className="max-w-3xl">
-          <SafeImage src={images[article.image]} alt={article.imageAlt} className="aspect-[16/9] w-full rounded-2xl object-cover" priority />
+        <Container>
+          <div className="max-w-3xl">
+          <SafeImage src={images[article.image]} alt={article.imageAlt} className="aspect-[16/9] w-full rounded-xl object-cover" priority />
           <p className="mt-6 text-sm text-muted">
             {article.date} · {article.readingTime} · {article.author}
           </p>
@@ -64,7 +65,7 @@ export function InsightArticlePage() {
               </section>
             ))}
           </div>
-          <aside className="mt-12 rounded-2xl bg-mist p-6">
+          <aside className="mt-12 rounded-xl bg-mist p-6">
             <h2 className="text-lg font-semibold text-navy">Continue reading the site</h2>
             <ul className="mt-3 space-y-2">
               {article.related.map((item) => (
@@ -76,6 +77,7 @@ export function InsightArticlePage() {
               ))}
             </ul>
           </aside>
+          </div>
         </Container>
       </article>
     </>
