@@ -52,6 +52,11 @@ export type Service = {
   seo: SeoFields;
 };
 
+export type GalleryImage = {
+  src: ImageKey;
+  alt: string;
+};
+
 export type Industry = {
   slug: string;
   title: string;
@@ -60,6 +65,7 @@ export type Industry = {
   description: string;
   image: ImageKey;
   imageAlt: string;
+  gallery: GalleryImage[];
   icon: IconName;
   challenges: Point[];
   solutions: Point[];

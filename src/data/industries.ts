@@ -10,6 +10,12 @@ export const industries: Industry[] = [
       "Manufacturers need to see quality, equipment health and production status without waiting for an end-of-shift report. Lognira designs AI and software that support inspection, maintenance and process follow-up on the factory floor.",
     image: "industryManufacturing",
     imageAlt: "Engineer working at industrial machinery with a laptop",
+    gallery: [
+      { src: "industryManufacturing", alt: "Engineer working with industrial machinery" },
+      { src: "solutionMaintenance", alt: "Technician servicing industrial equipment" },
+      { src: "visionDefect", alt: "Quality inspection on a production line" },
+      { src: "ppeHelmet", alt: "Industrial worker wearing a safety helmet" },
+    ],
     icon: "factory",
     challenges: [
       { title: "Defects found too late", description: "Quality issues surface after a batch has already moved on." },
@@ -46,6 +52,12 @@ export const industries: Industry[] = [
       "Transport operators need to know what is happening on the network while there is still time to respond. Lognira designs vision and monitoring solutions for traffic, vehicles and the infrastructure that supports them.",
     image: "industryTransport",
     imageAlt: "Vehicles travelling on a multi-lane highway",
+    gallery: [
+      { src: "industryTransport", alt: "Vehicles travelling on a multi-lane highway" },
+      { src: "solutionTraffic", alt: "Aerial view of a highway interchange" },
+      { src: "visionAnpr", alt: "Vehicle and number plate monitoring scene" },
+      { src: "visionIncident", alt: "Road operations and traffic incident context" },
+    ],
     icon: "car",
     challenges: [
       { title: "Incidents noticed late", description: "A stalled vehicle or wrong-way movement is seen only after congestion builds." },
@@ -84,6 +96,12 @@ export const industries: Industry[] = [
       "Healthcare organizations carry a heavy document and coordination load around care delivery. Lognira designs document intelligence, workflow support and analytics that help administrative and clinical support teams move work without losing the human decision.",
     image: "industryHealthcare",
     imageAlt: "Scientist using a microscope in a laboratory",
+    gallery: [
+      { src: "industryHealthcare", alt: "Healthcare professionals in a clinical setting" },
+      { src: "serviceDocuments", alt: "Document review in a professional office" },
+      { src: "solutionCopilot", alt: "Team reviewing information on a laptop" },
+      { src: "insightRag", alt: "Knowledge work with digital documents" },
+    ],
     icon: "heart",
     challenges: [
       { title: "Clinical documents take too long to read", description: "Reports and referrals are summarized by hand before anyone can act." },
@@ -120,6 +138,12 @@ export const industries: Industry[] = [
       "Banks, insurers and financial teams live in documents and controls. Lognira designs extraction, review support and analytics that help those teams process work with a clearer audit trail and fewer retyped fields.",
     image: "industryBanking",
     imageAlt: "City skyline of office towers associated with financial services",
+    gallery: [
+      { src: "industryBanking", alt: "Financial services workspace" },
+      { src: "solutionInvoice", alt: "Invoice and financial paperwork on a desk" },
+      { src: "insightInvoice", alt: "Finance documents prepared for processing" },
+      { src: "solutionBi", alt: "Business analytics charts on a monitor" },
+    ],
     icon: "landmark",
     challenges: [
       { title: "Document queues", description: "KYC files, invoices and claims wait because each one is read from scratch." },
@@ -156,6 +180,12 @@ export const industries: Industry[] = [
       "Construction and infrastructure businesses juggle tenders, site safety and progress across many documents and locations. Lognira designs tools that help commercial and site teams see requirements, compliance and safety issues more clearly.",
     image: "industryConstruction",
     imageAlt: "Construction crew standing on a large building site",
+    gallery: [
+      { src: "industryConstruction", alt: "Construction crew on a building site" },
+      { src: "solutionTender", alt: "Engineer reviewing technical drawings" },
+      { src: "solutionPpe", alt: "Worker in helmet and reflective vest" },
+      { src: "ppeVest", alt: "Site workers wearing safety vests" },
+    ],
     icon: "hardhat",
     challenges: [
       { title: "Tenders read under time pressure", description: "Eligibility and specifications are buried in long bid packs." },
@@ -193,6 +223,12 @@ export const industries: Industry[] = [
       "Logistics teams balance vehicles, warehouses and customer promises. Lognira designs software and analytics for fleet visibility, routing support, maintenance and the operational measures that keep a network understandable.",
     image: "industryLogistics",
     imageAlt: "Warehouse aisle with stored goods ready for distribution",
+    gallery: [
+      { src: "industryLogistics", alt: "Logistics and warehouse operations" },
+      { src: "solutionMaintenance", alt: "Equipment maintenance in an industrial setting" },
+      { src: "serviceAnalytics", alt: "Operations analytics and planning work" },
+      { src: "insightTransport", alt: "Transport and movement planning context" },
+    ],
     icon: "truck",
     challenges: [
       { title: "Fleet status is late", description: "A vehicle problem is known when a delivery is already missed." },
@@ -229,6 +265,12 @@ export const industries: Industry[] = [
       "Retailers and e-commerce teams need to answer customers, stock the right products and see demand before a promotion ends. Lognira designs assistants, forecasting and order workflows that support those decisions.",
     image: "industryRetail",
     imageAlt: "Shoppers in a grocery aisle lined with products",
+    gallery: [
+      { src: "industryRetail", alt: "Retail and commerce environment" },
+      { src: "solutionBi", alt: "Business intelligence charts on a screen" },
+      { src: "solutionCopilot", alt: "Team collaborating around a laptop" },
+      { src: "serviceGenerative", alt: "Digital assistants supporting customer work" },
+    ],
     icon: "bag",
     challenges: [
       { title: "Stock that does not match demand", description: "Popular items run out while other stock sits." },
@@ -265,6 +307,12 @@ export const industries: Industry[] = [
       "IT and telecom teams are accountable for availability. Lognira designs monitoring and assistance that help them see devices, understand alerts and report on the service levels they have committed to.",
     image: "industryTelecom",
     imageAlt: "Aisle of server racks in an enterprise data hall",
+    gallery: [
+      { src: "industryTelecom", alt: "Server aisle in an enterprise data centre" },
+      { src: "solutionNetwork", alt: "Network hardware in a rack" },
+      { src: "insightNetwork", alt: "Infrastructure monitoring context" },
+      { src: "serviceCloud", alt: "Cloud and infrastructure engineering work" },
+    ],
     icon: "server",
     challenges: [
       { title: "Alert noise", description: "Important failures are hard to see inside a stream of notifications." },

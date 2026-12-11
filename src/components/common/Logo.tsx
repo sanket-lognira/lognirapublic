@@ -14,13 +14,13 @@ export function Logo({ className, light = false }: LogoProps) {
         <path d="M28 40h18v10H28z" fill="#2563EB" />
       </svg>
       <span className="leading-tight">
-        <span className={cn("block font-display text-lg font-semibold tracking-tight", light ? "text-white" : "text-navy")}>
+        <span className={cn("block font-display text-lg font-bold tracking-tight", light ? "text-white" : "text-navy")}>
           Lognira
         </span>
         <span
           className={cn(
-            "block text-[10px] font-semibold tracking-[0.2em] uppercase",
-            light ? "text-slate-400" : "text-muted",
+            "block text-[10px] font-bold tracking-[0.22em] uppercase",
+            light ? "text-slate-300" : "text-muted",
           )}
         >
           IT Solutions
