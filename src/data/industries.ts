@@ -43,50 +43,7 @@ export const industries: Industry[] = [
       description: "AI quality inspection, predictive maintenance, production monitoring, industrial IoT, anomaly detection and process automation.",
     },
   },
-  {
-    slug: "transportation",
-    title: "Transportation & Smart Mobility",
-    navLabel: "Transportation",
-    summary: "A clearer operational picture of roads, vehicles and incidents from the cameras and systems you already run.",
-    description:
-      "Transport operators need to know what is happening on the network while there is still time to respond. Lognira IT designs vision and monitoring solutions for traffic, vehicles and the infrastructure that supports them.",
-    image: "industryTransport",
-    imageAlt: "A smart highway with traffic data overlays",
-    gallery: [
-      { src: "industryTransport", alt: "A smart highway with traffic data overlays" },
-      { src: "solutionTraffic", alt: "Traffic vision analytics" },
-      { src: "visionAnpr", alt: "Vehicle plate recognition" },
-      { src: "visionIncident", alt: "Road incident detection" },
-    ],
-    icon: "car",
-    challenges: [
-      { title: "Incidents noticed late", description: "A stalled vehicle or wrong-way movement is seen only after congestion builds." },
-      { title: "Counts collected by hand", description: "Classification and volume still depend on samples rather than continuous observation." },
-      { title: "Toll and access data in silos", description: "Plate reads and operational systems do not share a usable record." },
-      { title: "Infrastructure status is fragmented", description: "Cameras, devices and sites report health in different places." },
-    ],
-    solutions: [
-      { title: "Automatic number plate recognition", description: "Plate reads to support access, tolling and traffic operations." },
-      { title: "Incident and flow monitoring", description: "A single operational view of flow, incidents and camera status." },
-      { title: "Vehicle classification", description: "Vehicle classes counted for planning and lane operations." },
-      { title: "Wrong-way detection", description: "Vehicles travelling against the permitted direction raised for review." },
-      { title: "Stalled vehicle detection", description: "Stopped vehicles on a live carriageway brought to an operator." },
-      { title: "Traffic flow analytics", description: "Volume and movement patterns for operations and planning." },
-      { title: "Electronic tolling integration", description: "Plate and passage records prepared for the tolling process you run." },
-      { title: "Centralized infrastructure monitoring", description: "Device and site health in one place for the operations team." },
-    ],
-    benefits: [
-      "Operators hear about visible incidents sooner.",
-      "Planning uses continuous observations rather than occasional counts.",
-      "Tolling and access teams work from a structured passage record.",
-      "Infrastructure issues are visible alongside the traffic picture.",
-    ],
-    relatedSolutions: ["asset-management", "ai-network-monitoring", "ppe-detection"],
-    seo: {
-      title: "Transportation & Smart Mobility",
-      description: "ANPR, vehicle classification, wrong-way and stalled-vehicle detection, flow analytics and infrastructure monitoring.",
-    },
-  },
+
   {
     slug: "healthcare",
     title: "Healthcare & Life Sciences",
@@ -227,7 +184,7 @@ export const industries: Industry[] = [
       { src: "industryLogistics", alt: "Logistics and warehouse technology" },
       { src: "solutionMaintenance", alt: "Predictive equipment maintenance" },
       { src: "serviceAnalytics", alt: "Operations analytics" },
-      { src: "insightTransport", alt: "Smart mobility insights" },
+      { src: "insightTransport", alt: "Logistics and movement planning context" },
     ],
     icon: "truck",
     challenges: [

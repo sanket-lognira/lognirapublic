@@ -172,7 +172,7 @@ export function IndustriesSection() {
         <SectionHeading
           eyebrow="Industries"
           title="Industries we serve"
-          description="Solutions shaped for the operational realities of manufacturing, infrastructure, transport, care, finance, logistics, retail and enterprise IT."
+          description="Solutions shaped for the operational realities of manufacturing, infrastructure, care, finance, logistics, retail and enterprise IT."
         />
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {industries.map((industry) => (

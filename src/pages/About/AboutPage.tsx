@@ -34,7 +34,7 @@ export function AboutPage() {
               Lognira IT works with organizations that need artificial intelligence, automation, enterprise software and cloud engineering to be useful in daily operations. We design systems around a business problem, a person who owns the outcome, and a definition of what “done” looks like.
             </p>
             <p className="mt-4 text-base leading-8 text-muted">
-              {site.secondaryTagline} Our work covers generative AI, AI agents, document intelligence, computer vision, predictive analytics, custom software and enterprise applications for manufacturing, infrastructure, transport, healthcare, finance, logistics, retail and IT teams.
+              {site.secondaryTagline} Our work covers generative AI, AI agents, document intelligence, computer vision, predictive analytics, custom software and enterprise applications for manufacturing, infrastructure, healthcare, finance, logistics, retail and IT teams.
             </p>
           </div>
           <SafeImage

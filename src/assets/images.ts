@@ -9,7 +9,6 @@ import industryLogistics from "./images/industry-logistics.webp";
 import industryManufacturing from "./images/industry-manufacturing.webp";
 import industryRetail from "./images/industry-retail.webp";
 import industryTelecom from "./images/industry-telecom.webp";
-import industryTransport from "./images/industry-transport.webp";
 import insightAgents from "./images/insight-agents.webp";
 import insightInvoice from "./images/insight-invoice.webp";
 import insightMaintenance from "./images/insight-maintenance.webp";
@@ -68,7 +67,6 @@ export const images = {
   industryManufacturing,
   industryRetail,
   industryTelecom,
-  industryTransport,
   insightAgents,
   insightInvoice,
   insightMaintenance,

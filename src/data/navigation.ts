@@ -37,7 +37,6 @@ export const footerServices = [
 
 export const footerIndustries = [
   { label: "Manufacturing", to: "/industries/manufacturing" },
-  { label: "Transportation", to: "/industries/transportation" },
   { label: "Healthcare", to: "/industries/healthcare" },
   { label: "Banking & Finance", to: "/industries/banking" },
   { label: "Construction", to: "/industries/construction" },

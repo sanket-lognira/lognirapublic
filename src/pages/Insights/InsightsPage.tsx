@@ -10,7 +10,7 @@ export function InsightsPage() {
     <>
       <Seo
         title={`Insights | ${site.name}`}
-        description="Articles on AI agents, retrieval-augmented generation, invoice automation, industrial safety, maintenance, transportation, enterprise software and network monitoring."
+        description="Articles on AI agents, retrieval-augmented generation, invoice automation, industrial safety, maintenance, enterprise software and network monitoring."
         path="/insights"
       />
       <PageHero

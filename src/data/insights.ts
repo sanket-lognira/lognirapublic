@@ -236,53 +236,7 @@ export const articles: Article[] = [
       description: "Why equipment history, anomaly review and planner-approved recommendations matter more than a promised failure date.",
     },
   },
-  {
-    slug: "ai-intelligent-transportation",
-    title: "AI in Intelligent Transportation Systems",
-    summary: "Plate reads, vehicle classes and incident cues — and the operator who still decides what the road should do.",
-    date: "15 April 2026",
-    readingTime: "5 min read",
-    author: "Lognira IT Editorial",
-    image: "insightTransport",
-    imageAlt: "Smart transport insights",
-    sections: [
-      {
-        paragraphs: [
-          "Intelligent transportation is a broad phrase. In day-to-day operations it usually means a more timely picture of vehicles and incidents: who passed, what kind of vehicle it was, whether something is stopped, and whether a camera is even working.",
-          "Artificial intelligence helps where the raw material is video and the needed output is a structured event. It does not drive the road. It helps the control room see.",
-        ],
-      },
-      {
-        heading: "The events that matter",
-        paragraphs: [
-          "Automatic number plate recognition supports access, tolling and investigations when a plate can be tied to a time and a place, and when uncertain reads are reviewed. Classification and counting support planning when they run continuously rather than as an occasional survey.",
-          "Wrong-way movement and stalled vehicles matter because the response is time-sensitive. An alert that arrives after the queue has already formed is a report, not an operation.",
-        ],
-      },
-      {
-        heading: "Integration without the mythology",
-        paragraphs: [
-          "Tolling and traffic systems already exist. A vision layer is valuable when it can hand them a record they recognize: a passage, a class, an incident, a camera identifier. It is not valuable when it creates a second universe of data nobody posts into the process of record.",
-          "Public-space cameras also raise a plain obligation. People should be able to understand why a plate or a scene is retained and who can open it. That is an operating policy, and it should be settled with the technology, not after a complaint.",
-        ],
-      },
-      {
-        heading: "What a buyer should ask",
-        paragraphs: [
-          "Ask to see a wrong-way alert and a low-confidence plate, not only a sunny demo of a clean sign. Ask what the operator is expected to do in the first minute. Ask how camera failure is shown, because a dark feed is itself an incident.",
-          "The measure of success is a control room that acts sooner and argues less about what the camera showed. It is not a claim that congestion has been solved.",
-        ],
-      },
-    ],
-    related: [
-      { label: "Computer Vision services", to: "/services/computer-vision" },
-      { label: "Transportation", to: "/industries/transportation" },
-    ],
-    seo: {
-      title: "AI in Intelligent Transportation Systems",
-      description: "How ANPR, vehicle classification and incident detection support traffic operators, and what still has to be a human decision.",
-    },
-  },
+
   {
     slug: "enterprise-apps-dotnet-react",
     title: "Enterprise Application Development with .NET and React",

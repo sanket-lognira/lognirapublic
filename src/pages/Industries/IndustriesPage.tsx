@@ -13,7 +13,7 @@ export function IndustriesPage() {
     <>
       <Seo
         title={`Industries | ${site.name}`}
-        description="AI and enterprise software for manufacturing, transportation, healthcare, banking, construction, logistics, retail and IT."
+        description="AI and enterprise software for manufacturing, healthcare, banking, construction, logistics, retail and IT."
         path="/industries"
       />
       <PageHero

@@ -122,7 +122,7 @@ export const projects: Project[] = [
     image: "solutionAssets",
     imageAlt: "Highway operations control room with asset monitoring screens",
     focus: ["Asset registry", "PM schedules", "Spare parts", "GIS context", "Lifecycle history"],
-    sectors: ["Transportation", "Smart cities", "Industrial campuses", "Telecom field ops"],
+    sectors: ["Infrastructure", "Smart cities", "Industrial campuses", "Telecom field ops"],
     solutionSlug: "asset-management",
     seo: {
       title: "Project: Enterprise Asset Management",
