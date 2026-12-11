@@ -57,7 +57,7 @@ export function PpeDashboard() {
           <div className="relative overflow-hidden rounded-2xl bg-navy">
             <SafeImage
               src={images.ppeVest}
-              alt="Sample CCTV still of construction workers wearing helmets and high-visibility clothing"
+              alt="AI illustration of PPE detection on a worksite camera feed"
               className="aspect-[16/10] w-full object-cover opacity-95"
             />
             <span className="absolute top-[18%] left-[30%] h-[34%] w-[24%] border-2 border-emerald-400 bg-emerald-500/10">
@@ -137,14 +137,14 @@ function Stat({ label, value, note, tone }: { label: string; value: string; note
 }
 
 const extraCards = [
-  { title: "Helmet Detection", image: images.ppeHelmet, alt: "Site supervisors wearing safety helmets" },
-  { title: "Safety Vest Detection", image: images.ppeVest, alt: "Workers in high-visibility clothing on a construction deck" },
-  { title: "Gloves Detection", image: images.ppeGloves, alt: "Welder wearing protective gloves" },
-  { title: "Goggles Detection", image: images.ppeGoggles, alt: "Worker wearing a helmet, safety glasses and gloves" },
-  { title: "Safety Shoes Detection", image: images.ppeShoes, alt: "Worker in protective clothing and safety boots in a warehouse" },
-  { title: "Restricted Area Detection", image: images.ppeRestricted, alt: "Overhead view of a construction work area" },
-  { title: "Fire & Smoke Detection", image: images.ppeFire, alt: "Firefighters responding to a fire" },
-  { title: "Human Fall Detection", image: images.visionFall, alt: "Workers at height on a construction structure" },
+  { title: "Helmet Detection", image: images.ppeHelmet, alt: "AI illustration of a safety helmet with detection outline" },
+  { title: "Safety Vest Detection", image: images.ppeVest, alt: "AI illustration of a high-visibility safety vest" },
+  { title: "Gloves Detection", image: images.ppeGloves, alt: "AI illustration of protective work gloves" },
+  { title: "Goggles Detection", image: images.ppeGoggles, alt: "AI illustration of safety goggles with scan overlay" },
+  { title: "Safety Shoes Detection", image: images.ppeShoes, alt: "AI illustration of protective safety shoes" },
+  { title: "Restricted Area Detection", image: images.ppeRestricted, alt: "AI illustration of a restricted zone with barrier lines" },
+  { title: "Fire & Smoke Detection", image: images.ppeFire, alt: "AI illustration of fire and smoke detection" },
+  { title: "Human Fall Detection", image: images.visionFall, alt: "AI illustration of fall detection technology" },
 ];
 
 export function PpeExtraCards() {

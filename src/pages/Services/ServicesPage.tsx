@@ -23,7 +23,7 @@ export function ServicesPage() {
         description="From applied AI and document processing to enterprise software and cloud delivery, each practice is described in the language of the business problem it solves."
         crumbs={[{ label: "Home", to: "/" }, { label: "Services" }]}
         image="serviceAi"
-        imageAlt="Circuit board representing applied technology services"
+        imageAlt="AI illustration of applied technology services"
       />
       <section className="bg-mist py-20">
         <Container className="grid gap-6 md:grid-cols-2">

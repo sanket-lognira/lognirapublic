@@ -8,7 +8,7 @@ export const projects: Project[] = [
     overview:
       "This project describes an invoice-processing solution Lognira designs for finance teams who still receive bills as PDFs and photographs. It covers upload, field capture, tax checks and a record that can be handed to an existing finance system. It is a description of the offering, not a claim about a named customer deployment.",
     image: "solutionInvoice",
-    imageAlt: "Financial papers and a calculator on a desk",
+    imageAlt: "AI illustration of automated invoice processing",
     focus: ["Vendor and tax identifiers", "Invoice number and date", "Line items", "Tax checks", "Structured handover"],
     sectors: ["Finance operations", "Procurement", "Shared services"],
     solutionSlug: "ai-invoice-processing",
@@ -24,7 +24,7 @@ export const projects: Project[] = [
     overview:
       "This project describes a copilot Lognira designs for organizations whose procedures and records are hard to search. People ask questions in plain language, work with common office files and stay within their role. It is not presented as a completed deployment for a named client.",
     image: "solutionCopilot",
-    imageAlt: "Team reviewing documents with a laptop",
+    imageAlt: "AI illustration of an AI business copilot interface",
     focus: ["Document questions", "Authorized data questions", "Draft reports", "Role-based access"],
     sectors: ["Enterprise operations", "Commercial teams", "Professional services"],
     solutionSlug: "enterprise-ai-copilot",
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     overview:
       "This project describes workplace safety monitoring that Lognira designs for plants and construction sites. Supervisors see compliance, snapshots and an alert history. Sample figures used in the product view are demonstration data. This page does not describe a named site deployment.",
     image: "solutionPpe",
-    imageAlt: "Worker in a safety helmet and reflective vest in an industrial plant",
+    imageAlt: "AI illustration of PPE detection technology",
     focus: ["Helmet and vest checks", "Restricted areas", "Alert history", "Compliance view"],
     sectors: ["Manufacturing", "Construction", "Industrial yards"],
     solutionSlug: "ppe-detection",
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     overview:
       "This project describes how Lognira helps commercial teams read tender PDFs. Requirements, eligibility and specifications are extracted into a working view and a compliance matrix. The bid decision remains with the team. No customer bid is claimed here.",
     image: "solutionTender",
-    imageAlt: "Person reviewing technical drawings",
+    imageAlt: "AI illustration of tender evaluation technology",
     focus: ["Requirement extraction", "Eligibility review", "Compliance matrix", "Summaries"],
     sectors: ["Construction", "Infrastructure", "Enterprise suppliers"],
     solutionSlug: "ai-tender-analysis",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     overview:
       "This project describes network monitoring Lognira designs for IT and telecom operations. It covers device discovery, availability, resource pressure and service reporting. It is an offering description, not a report of a live customer network.",
     image: "solutionNetwork",
-    imageAlt: "Server and network hardware in a rack",
+    imageAlt: "AI illustration of network monitoring systems",
     focus: ["Device status", "Resource pressure", "Grouped notifications", "SLA reporting"],
     sectors: ["Enterprise IT", "Telecom", "Multi-site operations"],
     solutionSlug: "ai-network-monitoring",
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     overview:
       "This project describes predictive maintenance that Lognira designs for asset-heavy operations. Planners see health, anomalies and recommendations they can accept or reject. It does not claim a measured reduction for a named plant.",
     image: "solutionMaintenance",
-    imageAlt: "Technician working on industrial machinery",
+    imageAlt: "AI illustration of predictive maintenance technology",
     focus: ["Asset health", "Anomalies", "Recommendations", "Maintenance reports"],
     sectors: ["Manufacturing", "Fleet", "Facilities"],
     solutionSlug: "predictive-maintenance",
@@ -104,7 +104,7 @@ export const projects: Project[] = [
     overview:
       "This project describes a business intelligence copilot Lognira designs for leaders who wait too long for a standard cut of the numbers. Questions, charts, forecasts and exception lists are prepared for review. Illustrative charts are not live customer results.",
     image: "solutionBi",
-    imageAlt: "Analytics charts on a computer monitor",
+    imageAlt: "AI illustration of business intelligence dashboards",
     focus: ["Plain-language questions", "Charts", "Forecasts", "Exception lists"],
     sectors: ["Finance", "Operations", "Commercial leadership"],
     solutionSlug: "ai-business-intelligence",

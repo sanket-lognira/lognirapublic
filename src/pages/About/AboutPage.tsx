@@ -23,7 +23,7 @@ export function AboutPage() {
         description={site.description}
         crumbs={[{ label: "Home", to: "/" }, { label: "About Us" }]}
         image="aboutTeam"
-        imageAlt="Professionals collaborating in a meeting room"
+        imageAlt="AI illustration of collaborative technology strategy"
       />
       <section className="bg-white py-20">
         <Container className="grid gap-12 lg:grid-cols-2">
@@ -39,7 +39,7 @@ export function AboutPage() {
           </div>
           <SafeImage
             src={images.aboutApproach}
-            alt="Leadership team in discussion around a meeting table"
+            alt="AI illustration of a technology team collaborating around digital plans"
             className="aspect-[16/10] w-full rounded-xl object-cover shadow-[0_20px_50px_rgb(15_23_42_/_0.12)]"
           />
         </Container>

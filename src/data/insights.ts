@@ -9,7 +9,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightAgents",
-    imageAlt: "Professionals meeting around a conference table",
+    imageAlt: "AI illustration of autonomous AI agents coordinating work",
     sections: [
       {
         paragraphs: [
@@ -56,7 +56,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightRag",
-    imageAlt: "Library shelves filled with books",
+    imageAlt: "AI illustration of retrieval augmented generation knowledge graphs",
     sections: [
       {
         paragraphs: [
@@ -103,7 +103,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightInvoice",
-    imageAlt: "A hand signing a business document",
+    imageAlt: "AI illustration of invoice automation technology",
     sections: [
       {
         paragraphs: [
@@ -150,7 +150,7 @@ export const articles: Article[] = [
     readingTime: "6 min read",
     author: "Lognira Editorial",
     image: "ppeHelmet",
-    imageAlt: "Two site supervisors wearing safety helmets and a high-visibility vest",
+    imageAlt: "AI illustration of workplace safety technology",
     sections: [
       {
         paragraphs: [
@@ -197,7 +197,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightMaintenance",
-    imageAlt: "Technician working inside an electrical cabinet",
+    imageAlt: "AI illustration of predictive maintenance insights",
     sections: [
       {
         paragraphs: [
@@ -244,7 +244,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightTransport",
-    imageAlt: "A freight train on a railway line",
+    imageAlt: "AI illustration of smart transport insights",
     sections: [
       {
         paragraphs: [
@@ -291,7 +291,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightSoftware",
-    imageAlt: "A close view of software code on a display",
+    imageAlt: "AI illustration of modern software delivery",
     sections: [
       {
         paragraphs: [
@@ -338,7 +338,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira Editorial",
     image: "insightNetwork",
-    imageAlt: "An engineer working among racks of network equipment",
+    imageAlt: "AI illustration of network reliability insights",
     sections: [
       {
         paragraphs: [

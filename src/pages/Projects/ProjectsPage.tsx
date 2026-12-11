@@ -25,7 +25,7 @@ export function ProjectsPage() {
         description="These pages describe the kinds of systems Lognira designs. They do not name customers or claim that a particular organization is already live."
         crumbs={[{ label: "Home", to: "/" }, { label: "Projects" }]}
         image="solutionCopilot"
-        imageAlt="Team working through plans on a laptop"
+        imageAlt="AI illustration of an AI business copilot interface"
       />
 
       <section className="bg-mist py-16 sm:py-20">

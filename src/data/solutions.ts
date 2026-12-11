@@ -11,7 +11,7 @@ export const solutions: Solution[] = [
     overview:
       "Accounts teams still receive invoices as attachments. Lognira’s invoice processing solution is designed to capture the vendor, tax identifiers, invoice number and date, line items and tax details, then hold back anything that does not check out. A person approves the exception. Accepted records are ready to hand to the ERP or finance system you already use.",
     image: "solutionInvoice",
-    imageAlt: "Calculator, receipts and financial papers on a desk",
+    imageAlt: "AI illustration of automated invoice processing",
     icon: "invoice",
     capabilities: [
       { title: "Invoice upload", description: "Bring in the bill as a file rather than retyping it from a printout." },
@@ -48,7 +48,7 @@ export const solutions: Solution[] = [
     overview:
       "Staff lose hours looking for a clause, a figure or the latest version of a procedure. The Enterprise AI Copilot is designed so they can ask in plain language, work with PDF, spreadsheet and word-processing files, and query authorized data. Answers stay tied to the material the person’s role is allowed to see.",
     image: "solutionCopilot",
-    imageAlt: "Colleagues reviewing plans and a laptop together",
+    imageAlt: "AI illustration of an AI business copilot interface",
     icon: "messages",
     capabilities: [
       { title: "Conversational AI", description: "People ask a follow-up question instead of starting a search from zero." },
@@ -83,7 +83,7 @@ export const solutions: Solution[] = [
     overview:
       "Safety rules are only as consistent as the observation behind them. This solution is designed to watch for people, helmets, vests, goggles, gloves and footwear, and to note restricted areas, visible fire or smoke, and falls. Supervisors get snapshots, an alert history and a compliance view they can review. It supports the safety team. It does not replace inspections, training or the person who responds.",
     image: "solutionPpe",
-    imageAlt: "Industrial worker wearing a safety helmet and reflective vest beside heavy machinery",
+    imageAlt: "AI illustration of PPE detection in an industrial setting",
     icon: "shield",
     capabilities: [
       { title: "Person detection", description: "People in the camera view are identified so PPE can be checked against a person, not an empty scene." },
@@ -123,7 +123,7 @@ export const solutions: Solution[] = [
     overview:
       "Tender packs are long, and the costly mistakes are the requirements nobody noticed. AI Tender Analysis is designed so a team can upload the PDF, see requirements and technical specifications pulled out, compare documents and work from a compliance matrix and a summary. The bid decision stays with the people who own the response.",
     image: "solutionTender",
-    imageAlt: "Engineer reviewing technical drawings and specifications at a desk",
+    imageAlt: "AI illustration of tender and document evaluation",
     icon: "presentation",
     capabilities: [
       { title: "Tender PDF upload", description: "The pack your team received is the starting point, not a retyped brief." },
@@ -158,7 +158,7 @@ export const solutions: Solution[] = [
     overview:
       "Network teams are measured on availability and on how quickly they understand an incident. AI Network Monitoring is designed to discover devices, watch availability and resource pressure, follow interfaces, group notifications and support the SLA reports stakeholders expect. Assistance summarizes. Engineers still decide.",
     image: "solutionNetwork",
-    imageAlt: "Network and server equipment in a data centre rack",
+    imageAlt: "AI illustration of network infrastructure monitoring",
     icon: "network",
     capabilities: [
       { title: "SNMP monitoring", description: "Standard device signals collected from the equipment you already operate." },
@@ -193,7 +193,7 @@ export const solutions: Solution[] = [
     overview:
       "Calendar maintenance services equipment that is fine and misses equipment that is not. Predictive Maintenance is designed to follow asset health, look at history, surface anomalies and give maintainers a recommendation and a report they can take into the planning meeting. It informs the plan. It does not close a work order by itself.",
     image: "solutionMaintenance",
-    imageAlt: "Technician repairing industrial equipment in a workshop",
+    imageAlt: "AI illustration of predictive maintenance technology",
     icon: "wrench",
     capabilities: [
       { title: "Equipment health monitoring", description: "Each asset has a status a planner can understand." },
@@ -227,7 +227,7 @@ export const solutions: Solution[] = [
     overview:
       "Most organizations do not lack data. They lack a fast, trustworthy way to ask a question. The AI Business Intelligence Copilot is designed for natural language questions, assisted query preparation, interactive charts, forecasting, anomaly detection and recurring reports. Every figure in a product view is something a person can check. The examples on this page are illustrative.",
     image: "solutionBi",
-    imageAlt: "A monitor displaying business analytics charts",
+    imageAlt: "AI illustration of AI business intelligence dashboards",
     icon: "chart",
     capabilities: [
       { title: "Natural language questions", description: "A manager asks in the words they use in a meeting." },
