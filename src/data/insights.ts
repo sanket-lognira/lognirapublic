@@ -9,7 +9,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightAgents",
-    imageAlt: "AI illustration of autonomous AI agents coordinating work",
+    imageAlt: "Business meeting around a conference table",
     sections: [
       {
         paragraphs: [
@@ -56,7 +56,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightRag",
-    imageAlt: "AI illustration of retrieval augmented generation knowledge graphs",
+    imageAlt: "Retrieval augmented generation knowledge graphs",
     sections: [
       {
         paragraphs: [
@@ -103,7 +103,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightInvoice",
-    imageAlt: "AI illustration of invoice automation technology",
+    imageAlt: "Invoice automation technology",
     sections: [
       {
         paragraphs: [
@@ -150,7 +150,7 @@ export const articles: Article[] = [
     readingTime: "6 min read",
     author: "Lognira IT Editorial",
     image: "ppeHelmet",
-    imageAlt: "AI illustration of workplace safety technology",
+    imageAlt: "Workplace safety technology",
     sections: [
       {
         paragraphs: [
@@ -197,7 +197,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightMaintenance",
-    imageAlt: "AI illustration of predictive maintenance insights",
+    imageAlt: "Predictive maintenance insights",
     sections: [
       {
         paragraphs: [
@@ -244,7 +244,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightTransport",
-    imageAlt: "AI illustration of smart transport insights",
+    imageAlt: "Smart transport insights",
     sections: [
       {
         paragraphs: [
@@ -291,7 +291,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightSoftware",
-    imageAlt: "AI illustration of modern software delivery",
+    imageAlt: "Modern software delivery",
     sections: [
       {
         paragraphs: [
@@ -338,7 +338,7 @@ export const articles: Article[] = [
     readingTime: "5 min read",
     author: "Lognira IT Editorial",
     image: "insightNetwork",
-    imageAlt: "AI illustration of network reliability insights",
+    imageAlt: "Network reliability insights",
     sections: [
       {
         paragraphs: [

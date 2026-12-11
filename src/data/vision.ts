@@ -17,7 +17,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Automatic number plate recognition gives operations a structured read of vehicles passing a camera. Teams use it for access control, tolling support and traffic investigations, with a person confirming the cases that matter.",
     image: "visionAnpr",
-    imageAlt: "AI illustration of automatic number plate recognition",
+    imageAlt: "Automatic number plate recognition",
     capabilities: [
       { title: "Plate capture", description: "Plates are read from the camera view and stored with the time and location of the pass." },
       { title: "Vehicle context", description: "The read sits with the vehicle event so operators are not matching a plate to a story later." },
@@ -43,7 +43,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Fire and smoke detection watches camera views for visible signs of fire or smoke and raises them for confirmation. It is an early awareness aid for industrial and site teams, alongside — not instead of — alarms, inspections and emergency procedures.",
     image: "visionFire",
-    imageAlt: "AI illustration of fire and smoke detection",
+    imageAlt: "Fire and smoke detection",
     capabilities: [
       { title: "Visible fire cues", description: "Flames in a camera view are raised for a person to confirm." },
       { title: "Smoke cues", description: "Smoke that the camera can see is included in the same alert path." },
@@ -69,7 +69,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Intrusion detection is for perimeters, closed zones and after-hours areas. When something enters a view that should be clear, security receives the camera, the time and a snapshot rather than a vague alarm.",
     image: "visionIntrusion",
-    imageAlt: "AI illustration of intrusion detection systems",
+    imageAlt: "Intrusion detection systems",
     capabilities: [
       { title: "Zone awareness", description: "Areas you define as restricted are the ones that raise an alert." },
       { title: "Person and vehicle presence", description: "The alert distinguishes that something is there, for a guard to identify." },
@@ -95,7 +95,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "A fall on a site or in a facility is time-critical. Human fall detection is designed to notice a person down in a camera view and alert the team responsible for that area. It supports response. It does not replace supervision or emergency care.",
     image: "visionFall",
-    imageAlt: "AI illustration of fall detection technology",
+    imageAlt: "Fall detection technology",
     capabilities: [
       { title: "Person-down alerts", description: "A posture consistent with a fall is raised for immediate review." },
       { title: "Camera and time", description: "Responders know where to look and when the view changed." },
@@ -121,7 +121,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "People counting turns a camera into a measure of occupancy. Venue, retail and site teams use it to see when an area is busier than planned and to review patterns after the event, without treating the count as a perfect census.",
     image: "visionCrowd",
-    imageAlt: "AI illustration of crowd density monitoring",
+    imageAlt: "Crowd density monitoring",
     capabilities: [
       { title: "Occupancy awareness", description: "A running sense of how many people are in the defined view." },
       { title: "Busy-period visibility", description: "Peaks are visible to the team managing the space." },
@@ -147,7 +147,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Shared spaces — site gates, depots, urban crossings — are where vehicles and people meet. This capability highlights those moments for the operator responsible for the area, using the cameras already pointed at them.",
     image: "visionPedestrian",
-    imageAlt: "AI illustration of pedestrian detection",
+    imageAlt: "Pedestrian detection",
     capabilities: [
       { title: "Shared-space awareness", description: "People and vehicles in the same operational view are considered together." },
       { title: "Conflict cues", description: "Close or unexpected mixing is raised for a person to judge." },
@@ -173,7 +173,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Driver drowsiness detection watches for visible signs that a driver may be losing alertness and notifies the fleet operation. It is a prompt for a human check, not a judgment about a person and not a guarantee that every risk will be seen.",
     image: "visionDrowsiness",
-    imageAlt: "AI illustration of driver drowsiness detection",
+    imageAlt: "Driver drowsiness detection",
     capabilities: [
       { title: "Alertness cues", description: "Visible signs associated with drowsiness are raised for review." },
       { title: "Fleet context", description: "The notice reaches the operation responsible for that vehicle." },
@@ -199,7 +199,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Industrial defect detection applies computer vision where a person would otherwise inspect every unit by eye. Likely defects are queued for quality review. Accepted product keeps moving. The quality standard remains the one your process defines.",
     image: "visionDefect",
-    imageAlt: "AI illustration of product defect detection",
+    imageAlt: "Product defect detection",
     capabilities: [
       { title: "Visual inspection support", description: "Units with a visible issue are separated for a reviewer." },
       { title: "Line-speed awareness", description: "The check is meant to keep up with production, not to stop it for every item." },
@@ -225,7 +225,7 @@ export const visionSolutions: VisionSolution[] = [
     description:
       "Traffic incident detection watches road cameras for events that change how the network should be managed. Operators receive the camera, the type of event and the time, and they decide the response.",
     image: "visionIncident",
-    imageAlt: "AI illustration of road incident detection",
+    imageAlt: "Road incident detection",
     capabilities: [
       { title: "Incident cues", description: "Wrong-way travel, stopped vehicles and unusual flow are candidates for an alert." },
       { title: "Operator review", description: "A person confirms the event before it becomes an operational action." },
@@ -251,7 +251,7 @@ export const visionCards: VisionCard[] = [
     title: "PPE Detection",
     summary: "Monitor helmets, vests and other protective equipment across industrial and construction cameras.",
     image: "solutionPpe",
-    imageAlt: "AI illustration of PPE detection technology",
+    imageAlt: "PPE detection technology",
     href: "/solutions/ppe-detection",
   },
   ...visionSolutions.map((item) => ({

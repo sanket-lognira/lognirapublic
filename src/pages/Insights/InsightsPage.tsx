@@ -19,7 +19,7 @@ export function InsightsPage() {
         description="Practical explanations of the ideas behind our services. Dates are editorial sample dates and can be edited in the content files. Authors are listed without invented credentials."
         crumbs={[{ label: "Home", to: "/" }, { label: "Insights" }]}
         image="insightRag"
-        imageAlt="AI illustration of knowledge and insight systems"
+        imageAlt="Knowledge and insight systems"
       />
       <section className="bg-white py-16">
         <Container className="grid gap-8 md:grid-cols-2">

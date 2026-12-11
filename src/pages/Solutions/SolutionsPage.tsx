@@ -23,7 +23,7 @@ export function SolutionsPage() {
         description="Each solution page explains the business outcome, the capabilities and where it applies. They do not describe system architecture or a technology stack."
         crumbs={[{ label: "Home", to: "/" }, { label: "Solutions" }]}
         image="solutionTraffic"
-        imageAlt="AI illustration of intelligent traffic vision"
+        imageAlt="Intelligent traffic vision"
       />
       <section className="bg-mist py-20">
         <Container className="grid gap-6 md:grid-cols-2">

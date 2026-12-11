@@ -72,15 +72,15 @@ function InvoiceView() {
         <div className="relative mt-4 overflow-hidden rounded-xl border border-line bg-white shadow-[0_12px_28px_rgb(15_23_42_/_0.08)]">
           <SafeImage
             src={images.sampleInvoice}
-            alt="AI illustration of a sample invoice document used in the product demo"
+            alt="A sample invoice document used in the product demo"
             className="aspect-[3/4] w-full object-cover object-top"
           />
-          <span className="absolute top-[18%] left-[8%] h-[7%] w-[54%] rounded border-2 border-accent/80 bg-accent/10" />
-          <span className="absolute top-[28%] left-[8%] h-[5%] w-[40%] rounded border-2 border-cyan/80 bg-cyan/10" />
-          <span className="absolute top-[48%] left-[8%] h-[18%] w-[84%] rounded border-2 border-emerald-500/70 bg-emerald-500/10" />
+          <span className="absolute top-[14%] left-[10%] h-[6%] w-[48%] rounded-sm border-2 border-accent/70 bg-accent/10" />
+          <span className="absolute top-[22%] right-[12%] h-[5%] w-[28%] rounded-sm border-2 border-cyan/70 bg-cyan/10" />
+          <span className="absolute top-[52%] left-[10%] h-[16%] w-[80%] rounded-sm border-2 border-emerald-500/60 bg-emerald-500/10" />
           <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-navy/80 px-3 py-2 text-[11px] text-white">
             <span>invoice-sample-1042.pdf</span>
-            <span className="text-cyan">3 fields highlighted</span>
+            <span className="text-cyan">Vendor · invoice no. · lines</span>
           </div>
         </div>
       </div>
@@ -134,7 +134,7 @@ function CopilotView() {
         <p className="text-xs font-semibold tracking-wide text-muted uppercase">Source document</p>
         <SafeImage
           src={images.sampleAgreement}
-          alt="AI illustration of a sample facilities agreement used in the copilot demo"
+          alt="A sample facilities agreement used in the copilot demo"
           className="mt-3 aspect-[3/4] w-full rounded-xl object-cover object-top shadow-[0_12px_28px_rgb(15_23_42_/_0.08)]"
         />
       </div>
@@ -169,7 +169,7 @@ function TenderView() {
         <p className="text-xs font-semibold tracking-wide text-muted uppercase">Sample tender pack</p>
         <SafeImage
           src={images.sampleTender}
-          alt="AI illustration of a sample tender document used in the product demo"
+          alt="A sample tender document used in the product demo"
           className="mt-3 aspect-[3/4] w-full rounded-xl object-cover object-top shadow-[0_12px_28px_rgb(15_23_42_/_0.08)]"
         />
       </div>

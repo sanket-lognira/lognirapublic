@@ -28,7 +28,7 @@ export function ContactPage() {
           <div>
             <SafeImage
               src={images.contactOffice}
-              alt="AI illustration of a modern technology office interior"
+              alt="A modern technology office interior"
               className="aspect-[4/3] w-full rounded-2xl object-cover"
             />
             <div className="mt-6 space-y-3 text-sm leading-6 text-muted">

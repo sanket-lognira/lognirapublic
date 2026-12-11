@@ -22,7 +22,7 @@ export function IndustriesPage() {
         description="Each industry page covers the operational challenges we design for and the solutions that respond to them. There are no invented case studies on these pages."
         crumbs={[{ label: "Home", to: "/" }, { label: "Industries" }]}
         image="industryConstruction"
-        imageAlt="AI illustration of construction technology overlays"
+        imageAlt="Construction technology overlays"
       />
       <section className="bg-white py-20">
         <Container className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
