@@ -3,6 +3,7 @@ import { Container } from "@/components/common/Container";
 import { CtaBand } from "@/components/common/CtaBand";
 import { PageHero } from "@/components/common/PageHero";
 import { Seo } from "@/components/common/Seo";
+import { AssetManagementShowcase } from "@/components/sections/AssetManagementShowcase";
 import { PpeDashboard, PpeExtraCards } from "@/components/sections/PpeDashboard";
 import { PointGrid } from "@/components/sections/PointGrid";
 import { ProductShowcase } from "@/components/sections/ProductShowcase";
@@ -48,15 +49,27 @@ export function SolutionDetailPage() {
       <section className="bg-white py-16">
         <Container>
           <h2 className="text-3xl font-semibold text-navy">
-            {solution.showcase === "ppe" ? "Safety monitoring demonstration" : "Product view"}
+            {solution.showcase === "ppe"
+              ? "Safety monitoring demonstration"
+              : solution.showcase === "assets"
+                ? "Asset management workspace"
+                : "Product view"}
           </h2>
           <p className="mt-4 max-w-3xl text-base leading-7 text-muted">
             {solution.showcase === "ppe"
               ? "A sample operations panel showing how camera checks, alerts and weekly trends can appear for a worksite supervisor."
-              : "A detailed sample workspace for this offering — including extracted fields, checks and review steps — so you can see how the product is meant to be used."}
+              : solution.showcase === "assets"
+                ? "A sample operations workspace covering registry, maintenance, inventory and GIS-style metrics for field assets."
+                : "A detailed sample workspace for this offering — including extracted fields, checks and review steps — so you can see how the product is meant to be used."}
           </p>
           <div className="mt-8">
-            {solution.showcase === "ppe" ? <PpeDashboard /> : <ProductShowcase kind={solution.showcase} />}
+            {solution.showcase === "ppe" ? (
+              <PpeDashboard />
+            ) : solution.showcase === "assets" ? (
+              <AssetManagementShowcase />
+            ) : (
+              <ProductShowcase kind={solution.showcase} />
+            )}
           </div>
         </Container>
       </section>
@@ -73,7 +86,11 @@ export function SolutionDetailPage() {
           </Container>
         </section>
       ) : null}
-      <PointGrid title="Business benefits" items={solution.benefits} muted={solution.showcase !== "ppe"} />
+      <PointGrid
+        title="Business benefits"
+        items={solution.benefits}
+        muted={solution.showcase !== "ppe" && solution.showcase !== "assets"}
+      />
       <section className="bg-white py-16">
         <Container>
           <h2 className="text-3xl font-semibold text-navy">Industry applications</h2>
@@ -100,7 +117,13 @@ export function SolutionDetailPage() {
         </Container>
       </section>
       <CtaBand
-        title={solution.showcase === "ppe" ? "See PPE monitoring on your site." : "Request a demo"}
+        title={
+          solution.showcase === "ppe"
+            ? "See PPE monitoring on your site."
+            : solution.showcase === "assets"
+              ? "See asset management for your estate."
+              : "Request a demo"
+        }
         description="Tell us about the operation you want to improve. We will help you explore whether this solution is the right fit."
         primaryTo={`/contact?topic=${demoTopic}`}
         primaryLabel="Request a Demo"

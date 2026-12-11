@@ -81,7 +81,7 @@ export const industries: Industry[] = [
       "Tolling and access teams work from a structured passage record.",
       "Infrastructure issues are visible alongside the traffic picture.",
     ],
-    relatedSolutions: ["ppe-detection", "ai-network-monitoring", "predictive-maintenance"],
+    relatedSolutions: ["asset-management", "ai-network-monitoring", "ppe-detection"],
     seo: {
       title: "Transportation & Smart Mobility",
       description: "ANPR, vehicle classification, wrong-way and stalled-vehicle detection, flow analytics and infrastructure monitoring.",
@@ -208,7 +208,7 @@ export const industries: Industry[] = [
       "Site leaders get a more consistent view of visible safety issues.",
       "Project information is easier to find than in a shared folder.",
     ],
-    relatedSolutions: ["ai-tender-analysis", "ppe-detection", "predictive-maintenance"],
+    relatedSolutions: ["asset-management", "ai-tender-analysis", "ppe-detection"],
     seo: {
       title: "Construction & Infrastructure",
       description: "AI tender analysis, compliance checks, progress monitoring, PPE detection, restricted areas and construction document intelligence.",

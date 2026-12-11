@@ -34,6 +34,7 @@ import serviceDocuments from "./images/service-documents.webp";
 import serviceGenerative from "./images/service-generative.webp";
 import serviceSoftware from "./images/service-software.webp";
 import serviceVision from "./images/service-vision.webp";
+import solutionAssets from "./images/solution-assets.webp";
 import solutionBi from "./images/solution-bi.webp";
 import solutionCopilot from "./images/solution-copilot.webp";
 import solutionInvoice from "./images/solution-invoice.webp";
@@ -92,6 +93,7 @@ export const images = {
   serviceGenerative,
   serviceSoftware,
   serviceVision,
+  solutionAssets,
   solutionBi,
   solutionCopilot,
   solutionInvoice,

@@ -23,7 +23,8 @@ export type IconName =
   | "messages"
   | "network"
   | "wrench"
-  | "presentation";
+  | "presentation"
+  | "boxes";
 
 export type Point = {
   title: string;
@@ -81,7 +82,8 @@ export type ShowcaseKey =
   | "tender"
   | "network"
   | "maintenance"
-  | "bi";
+  | "bi"
+  | "assets";
 
 export type Solution = {
   slug: string;

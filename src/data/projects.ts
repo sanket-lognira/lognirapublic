@@ -113,6 +113,22 @@ export const projects: Project[] = [
       description: "A business intelligence offering for plain-language questions, charts, forecasts and reviewed reports.",
     },
   },
+  {
+    slug: "asset-management",
+    title: "Enterprise Asset Management",
+    summary: "A registry, maintenance and inventory offering for highway, city and field assets.",
+    overview:
+      "This project describes an asset management workspace Lognira IT designs for teams that track CCTV, network, power and roadside devices. It covers registry, PM schedules, spare parts and map context. Sample DEMO records are illustrative only.",
+    image: "solutionAssets",
+    imageAlt: "Highway operations control room with asset monitoring screens",
+    focus: ["Asset registry", "PM schedules", "Spare parts", "GIS context", "Lifecycle history"],
+    sectors: ["Transportation", "Smart cities", "Industrial campuses", "Telecom field ops"],
+    solutionSlug: "asset-management",
+    seo: {
+      title: "Project: Enterprise Asset Management",
+      description: "An asset management offering for registry, preventive maintenance, inventory and GIS visibility.",
+    },
+  },
 ];
 
 export function getProject(slug: string | undefined): Project | undefined {

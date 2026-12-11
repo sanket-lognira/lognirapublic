@@ -1,6 +1,7 @@
 import {
   BarChart3,
   Bot,
+  Boxes,
   BrainCircuit,
   Car,
   Cloud,
@@ -50,6 +51,7 @@ const iconMap: Record<IconName, LucideIcon> = {
   network: Monitor,
   wrench: Wrench,
   presentation: Presentation,
+  boxes: Boxes,
 };
 
 export function Icon({ name, className }: { name: IconName; className?: string }) {

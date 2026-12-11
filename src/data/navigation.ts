@@ -50,6 +50,7 @@ export const serviceInterestOptions = [
   "Document Intelligence",
   "Computer Vision",
   "Enterprise Software",
+  "Asset Management",
   "Cloud Solutions",
   "Custom Development",
   "Other",

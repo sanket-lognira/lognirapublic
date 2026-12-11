@@ -14,7 +14,7 @@ const biData = [
 ];
 
 export function ProductShowcase({ kind }: { kind: ShowcaseKey }) {
-  if (kind === "ppe") return null;
+  if (kind === "ppe" || kind === "assets") return null;
 
   return (
     <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_20px_48px_rgb(15_23_42_/_0.08)]">

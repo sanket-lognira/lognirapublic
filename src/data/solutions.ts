@@ -252,6 +252,44 @@ export const solutions: Solution[] = [
       description: "Natural language questions, assisted queries, interactive charts, forecasting, anomaly detection and automated business reporting.",
     },
   },
+  {
+    slug: "asset-management",
+    title: "Enterprise Asset Management",
+    navLabel: "Asset Management",
+    summary:
+      "Register, locate and maintain field assets — from CCTV and network gear to power systems and VMS — with PM, inventory and GIS in one workspace.",
+    description:
+      "An enterprise asset management platform for infrastructure and operations teams who need a single registry for assets, maintenance, spare parts and map-based visibility.",
+    overview:
+      "Lognira IT designs asset management systems that keep the physical estate visible: what you own, where it sits, who maintains it, when the next PM is due, and which spare parts are moving through warehouses. The product view on this page uses sample records (DEMO-AST, DEMO-PM, DEMO-TXN) so teams can see the shape of the workspace. It is an offering description, not a claim about a named live deployment.",
+    image: "solutionAssets",
+    imageAlt: "Highway operations control room with asset monitoring screens",
+    icon: "boxes",
+    capabilities: [
+      { title: "Asset registry", description: "Tag, model, category, manufacturer, location and vendor held in one record." },
+      { title: "Catalog structure", description: "Categories, types, manufacturers and models keep the estate consistent." },
+      { title: "Lifecycle timeline", description: "Registered, assigned, transferred and maintenance events stay on the asset history." },
+      { title: "Preventive maintenance", description: "PM schedules, due dates, priority and engineer ownership in one list." },
+      { title: "Work orders & faults", description: "Corrective work and fault reporting linked back to the asset." },
+      { title: "Spare parts inventory", description: "Warehouses, stock levels, low-stock watches and purchase entry." },
+      { title: "Stock transactions", description: "Stock in, stock out and consumption with a clear audit trail." },
+      { title: "GIS asset map", description: "Map clusters and asset details for field and control-room teams." },
+      { title: "Reports & AI assist", description: "Operational summaries and an assistant that answers questions about a selected asset." },
+    ],
+    benefits: [
+      { title: "One source of truth for field assets", description: "Operations stop hunting across spreadsheets for tags and locations." },
+      { title: "Maintenance that stays ahead", description: "Overdue PMs and open work are visible before a roadside failure." },
+      { title: "Inventory tied to real work", description: "Parts movement links to assets and work orders." },
+      { title: "Map-ready operations", description: "Control rooms see where online, offline and critical assets sit." },
+    ],
+    applications: ["Highway & traffic infrastructure", "Smart city operations", "Industrial campuses", "Telecom & network field assets", "Facilities and utilities"],
+    related: ["predictive-maintenance", "ai-network-monitoring", "ppe-detection"],
+    showcase: "assets",
+    seo: {
+      title: "Enterprise Asset Management",
+      description: "Asset registry, lifecycle, preventive maintenance, spare parts inventory, stock transactions and GIS mapping for field and infrastructure operations.",
+    },
+  },
 ];
 
 export function getSolution(slug: string | undefined): Solution | undefined {

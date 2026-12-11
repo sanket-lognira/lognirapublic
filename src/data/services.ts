@@ -262,7 +262,7 @@ export const services: Service[] = [
       { title: "Cleaner integrations", description: "Partner and internal systems exchange agreed information." },
       { title: "Room to change", description: "A well-bounded application can grow with the operation." },
     ],
-    relatedSolutions: ["enterprise-ai-copilot", "ai-invoice-processing", "ai-network-monitoring"],
+    relatedSolutions: ["asset-management", "enterprise-ai-copilot", "ai-network-monitoring"],
     seo: {
       title: "Custom Software Development",
       description: "ASP.NET Core, React, REST APIs, microservices, database design and system integration for enterprise teams.",
