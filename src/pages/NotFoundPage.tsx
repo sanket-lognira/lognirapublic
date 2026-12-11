@@ -8,7 +8,7 @@ export function NotFoundPage() {
     <>
       <Seo
         title={`Page not found | ${site.name}`}
-        description="The page you requested is not part of the Lognira IT Solutions website."
+        description="The page you requested is not part of the Lognira IT website."
         path="/404"
       />
       <section className="bg-mist">

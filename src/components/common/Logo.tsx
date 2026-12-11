@@ -15,15 +15,7 @@ export function Logo({ className, light = false }: LogoProps) {
       </svg>
       <span className="leading-tight">
         <span className={cn("block font-display text-lg font-bold tracking-tight", light ? "text-white" : "text-navy")}>
-          Lognira
-        </span>
-        <span
-          className={cn(
-            "block text-[10px] font-bold tracking-[0.22em] uppercase",
-            light ? "text-slate-300" : "text-muted",
-          )}
-        >
-          IT Solutions
+          Lognira IT
         </span>
       </span>
     </span>

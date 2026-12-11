@@ -14,7 +14,7 @@ export function ServicesPage() {
     <>
       <Seo
         title={`Services | ${site.name}`}
-        description="AI and machine learning, document intelligence, computer vision, custom software, cloud engineering and API development from Lognira IT Solutions."
+        description="AI and machine learning, document intelligence, computer vision, custom software, cloud engineering and API development from Lognira IT."
         path="/services"
       />
       <PageHero

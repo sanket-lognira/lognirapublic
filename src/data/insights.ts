@@ -7,7 +7,7 @@ export const articles: Article[] = [
     summary: "What changes when software can pursue a business task across steps — and where a person still has to own the outcome.",
     date: "14 January 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightAgents",
     imageAlt: "AI illustration of autonomous AI agents coordinating work",
     sections: [
@@ -54,7 +54,7 @@ export const articles: Article[] = [
     summary: "Why answering from your own documents is a different problem from asking a general model to improvise.",
     date: "4 February 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightRag",
     imageAlt: "AI illustration of retrieval augmented generation knowledge graphs",
     sections: [
@@ -101,7 +101,7 @@ export const articles: Article[] = [
     summary: "What changes for accounts payable when an invoice is read, checked and held for a person only when it fails.",
     date: "25 February 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightInvoice",
     imageAlt: "AI illustration of invoice automation technology",
     sections: [
@@ -148,7 +148,7 @@ export const articles: Article[] = [
     summary: "Helmets, restricted areas, smoke and falls: what cameras can contribute to safety, and what they must not be asked to replace.",
     date: "11 March 2026",
     readingTime: "6 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "ppeHelmet",
     imageAlt: "AI illustration of workplace safety technology",
     sections: [
@@ -195,7 +195,7 @@ export const articles: Article[] = [
     summary: "Moving from a calendar, or a breakdown, to a plan that uses the history the asset has already given you.",
     date: "26 March 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightMaintenance",
     imageAlt: "AI illustration of predictive maintenance insights",
     sections: [
@@ -242,7 +242,7 @@ export const articles: Article[] = [
     summary: "Plate reads, vehicle classes and incident cues — and the operator who still decides what the road should do.",
     date: "15 April 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightTransport",
     imageAlt: "AI illustration of smart transport insights",
     sections: [
@@ -289,7 +289,7 @@ export const articles: Article[] = [
     summary: "Why this pairing shows up so often when the real requirement is a dependable business system, not a one-off site.",
     date: "6 May 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightSoftware",
     imageAlt: "AI illustration of modern software delivery",
     sections: [
@@ -336,7 +336,7 @@ export const articles: Article[] = [
     summary: "Availability is not a green icon. It is knowing what failed, what else failed with it, and what you owe the business.",
     date: "20 May 2026",
     readingTime: "5 min read",
-    author: "Lognira Editorial",
+    author: "Lognira IT Editorial",
     image: "insightNetwork",
     imageAlt: "AI illustration of network reliability insights",
     sections: [

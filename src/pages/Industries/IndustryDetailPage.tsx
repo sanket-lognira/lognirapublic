@@ -47,7 +47,7 @@ export function IndustryDetailPage() {
           <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div>
               <p className="eyebrow text-accent">About this industry</p>
-              <h2 className="mt-4 text-3xl font-bold tracking-tight text-navy sm:text-4xl">How Lognira works in this sector</h2>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-navy sm:text-4xl">How Lognira IT works in this sector</h2>
               <p className="mt-5 text-base leading-8 text-muted sm:text-lg">{industry.description}</p>
             </div>
             <div className="grid gap-3 sm:grid-cols-2">

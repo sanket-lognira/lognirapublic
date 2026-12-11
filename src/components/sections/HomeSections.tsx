@@ -48,9 +48,8 @@ export function HeroSection() {
           transition={{ duration: 0.7, ease: "easeOut" }}
         >
           <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-white sm:text-6xl lg:text-7xl">
-            Lognira
+            Lognira IT
           </p>
-          <p className="mt-3 text-sm font-semibold tracking-[0.28em] text-cyan uppercase">IT Solutions</p>
 
           <div className="mt-8 h-px w-16 bg-gradient-to-r from-cyan to-accent" aria-hidden="true" />
 
@@ -114,7 +113,7 @@ export function IntroSection() {
         <SectionHeading
           eyebrow="Who we are"
           title="Technology That Moves Your Business Forward."
-          description="At Lognira, we combine technology expertise and innovative thinking to create digital solutions that deliver real business value. From AI-powered automation to enterprise software platforms, we help organizations modernize processes, improve efficiency and stay ahead in an evolving digital world."
+          description="At Lognira IT, we combine technology expertise and innovative thinking to create digital solutions that deliver real business value. From AI-powered automation to enterprise software platforms, we help organizations modernize processes, improve efficiency and stay ahead in an evolving digital world."
         />
         <div className="grid gap-5">
           {points.map((point) => (
@@ -217,7 +216,7 @@ export function WhySection() {
       <Container className="relative">
         <SectionHeading
           light
-          eyebrow="Why Lognira"
+          eyebrow="Why Lognira IT"
           title="How we work with you"
           description="A delivery approach focused on the business result. We do not publish invented customer counts or performance claims."
         />

@@ -16,13 +16,13 @@ export function ProjectsPage() {
     <>
       <Seo
         title={`Projects | ${site.name}`}
-        description="A portfolio of solution offerings Lognira designs, from invoice processing and copilots to safety and infrastructure monitoring."
+        description="A portfolio of solution offerings Lognira IT designs, from invoice processing and copilots to safety and infrastructure monitoring."
         path="/projects"
       />
       <PageHero
         eyebrow="Projects"
         title="Solution offerings, not invented deployments."
-        description="These pages describe the kinds of systems Lognira designs. They do not name customers or claim that a particular organization is already live."
+        description="These pages describe the kinds of systems Lognira IT designs. They do not name customers or claim that a particular organization is already live."
         crumbs={[{ label: "Home", to: "/" }, { label: "Projects" }]}
         image="solutionCopilot"
         imageAlt="AI illustration of an AI business copilot interface"

@@ -8,7 +8,7 @@ export const services: Service[] = [
     summary:
       "Practical AI for decisions, documents and operations — designed around the way your teams already work.",
     overview:
-      "Lognira helps organizations apply artificial intelligence where it changes the work, not only the demonstration. We design machine learning, language and vision solutions that fit existing processes, keep people in control of exceptions and produce outputs teams can actually use.",
+      "Lognira IT helps organizations apply artificial intelligence where it changes the work, not only the demonstration. We design machine learning, language and vision solutions that fit existing processes, keep people in control of exceptions and produce outputs teams can actually use.",
     image: "serviceAi",
     imageAlt: "AI illustration of applied artificial intelligence",
     icon: "brain",
@@ -38,7 +38,7 @@ export const services: Service[] = [
     relatedSolutions: ["enterprise-ai-copilot", "ai-business-intelligence", "ai-invoice-processing"],
     seo: {
       title: "Artificial Intelligence & Machine Learning",
-      description: "AI agent development, generative AI, enterprise copilots, RAG applications, predictive analytics and workflow automation from Lognira IT Solutions.",
+      description: "AI agent development, generative AI, enterprise copilots, RAG applications, predictive analytics and workflow automation from Lognira IT.",
     },
   },
   {
@@ -47,7 +47,7 @@ export const services: Service[] = [
     navLabel: "AI Agents & Automation",
     summary: "Supervised agents that take a business task from intake to a clear next step.",
     overview:
-      "An AI agent is useful when a process has a goal, known inputs and a point where a person must approve or take over. Lognira designs agents for intake, follow-up and coordination so work does not depend on someone remembering the next email.",
+      "An AI agent is useful when a process has a goal, known inputs and a point where a person must approve or take over. Lognira IT designs agents for intake, follow-up and coordination so work does not depend on someone remembering the next email.",
     image: "serviceAgents",
     imageAlt: "AI illustration of AI agents coordinating workflows",
     icon: "bot",
@@ -84,7 +84,7 @@ export const services: Service[] = [
     navLabel: "Document Intelligence",
     summary: "Turn invoices, purchase orders, contracts and forms into structured records your teams can check.",
     overview:
-      "Document intelligence at Lognira is about getting reliable fields out of the files a business already receives. We combine recognition, validation and review so finance, procurement and legal teams spend time on exceptions rather than retyping.",
+      "Document intelligence at Lognira IT is about getting reliable fields out of the files a business already receives. We combine recognition, validation and review so finance, procurement and legal teams spend time on exceptions rather than retyping.",
     image: "serviceDocuments",
     imageAlt: "AI illustration of document intelligence",
     icon: "file",
@@ -123,7 +123,7 @@ export const services: Service[] = [
     navLabel: "Generative AI & Copilots",
     summary: "Copilots that answer from your documents and draft the updates your teams keep rewriting.",
     overview:
-      "Generative AI is only as useful as the material it is allowed to use. Lognira designs enterprise copilots that work over approved documents, respect who is allowed to see what, and make the source of an answer visible.",
+      "Generative AI is only as useful as the material it is allowed to use. Lognira IT designs enterprise copilots that work over approved documents, respect who is allowed to see what, and make the source of an answer visible.",
     image: "serviceGenerative",
     imageAlt: "AI illustration of generative AI systems",
     icon: "spark",
@@ -160,7 +160,7 @@ export const services: Service[] = [
     navLabel: "Computer Vision",
     summary: "Use existing cameras to notice safety, traffic and quality issues while there is still time to respond.",
     overview:
-      "Many sites already record video and only watch it after something has gone wrong. Lognira designs computer vision for workplace safety, roads and industrial quality so teams get a consistent view of what the cameras see.",
+      "Many sites already record video and only watch it after something has gone wrong. Lognira IT designs computer vision for workplace safety, roads and industrial quality so teams get a consistent view of what the cameras see.",
     image: "serviceVision",
     imageAlt: "AI illustration of computer vision systems",
     icon: "scan",
@@ -199,7 +199,7 @@ export const services: Service[] = [
     navLabel: "Predictive Analytics & BI",
     summary: "Turn operational history into forecasts, exceptions and questions your leaders can ask in plain language.",
     overview:
-      "Reporting that only describes last month leaves teams reacting. Lognira builds analytics that highlight what is changing, what may happen next and where a person should look, with charts and explanations a business audience can use.",
+      "Reporting that only describes last month leaves teams reacting. Lognira IT builds analytics that highlight what is changing, what may happen next and where a person should look, with charts and explanations a business audience can use.",
     image: "serviceAnalytics",
     imageAlt: "AI illustration of analytics and data visualization",
     icon: "chart",
@@ -236,7 +236,7 @@ export const services: Service[] = [
     navLabel: "Custom Software",
     summary: "Enterprise web applications, APIs and integrations built around the process you actually run.",
     overview:
-      "Packaged software is the right answer until the process, the controls or the integrations no longer fit. Lognira designs and builds custom enterprise applications — including ASP.NET Core services and React experiences — so the system follows the business.",
+      "Packaged software is the right answer until the process, the controls or the integrations no longer fit. Lognira IT designs and builds custom enterprise applications — including ASP.NET Core services and React experiences — so the system follows the business.",
     image: "serviceSoftware",
     imageAlt: "AI illustration of custom software architecture",
     icon: "code",
@@ -274,7 +274,7 @@ export const services: Service[] = [
     navLabel: "Cloud & DevOps",
     summary: "Azure and AWS foundations, container delivery and monitoring that make releases and operations more predictable.",
     overview:
-      "Cloud work at Lognira is practical: move what should move, run what you already have more consistently, and give operations a clear view of health. We work with Microsoft Azure, Amazon Web Services, containers and delivery pipelines.",
+      "Cloud work at Lognira IT is practical: move what should move, run what you already have more consistently, and give operations a clear view of health. We work with Microsoft Azure, Amazon Web Services, containers and delivery pipelines.",
     image: "serviceCloud",
     imageAlt: "AI illustration of cloud infrastructure platforms",
     icon: "cloud",
@@ -312,7 +312,7 @@ export const services: Service[] = [
     navLabel: "API & Microservices",
     summary: "Interfaces and service boundaries that let systems exchange work without a tangle of one-off connections.",
     overview:
-      "When every integration is a private shortcut, a small change breaks something unexpected. Lognira designs APIs and service boundaries so internal teams and partners can exchange agreed information, with access and ownership that a business can explain.",
+      "When every integration is a private shortcut, a small change breaks something unexpected. Lognira IT designs APIs and service boundaries so internal teams and partners can exchange agreed information, with access and ownership that a business can explain.",
     image: "serviceApi",
     imageAlt: "AI illustration of API connectivity systems",
     icon: "workflow",

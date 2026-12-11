@@ -7,7 +7,7 @@ export const industries: Industry[] = [
     navLabel: "Manufacturing",
     summary: "Quality, uptime and production visibility for plants that cannot afford a surprise stoppage.",
     description:
-      "Manufacturers need to see quality, equipment health and production status without waiting for an end-of-shift report. Lognira designs AI and software that support inspection, maintenance and process follow-up on the factory floor.",
+      "Manufacturers need to see quality, equipment health and production status without waiting for an end-of-shift report. Lognira IT designs AI and software that support inspection, maintenance and process follow-up on the factory floor.",
     image: "industryManufacturing",
     imageAlt: "AI illustration of a smart factory with sensor overlays",
     gallery: [
@@ -49,7 +49,7 @@ export const industries: Industry[] = [
     navLabel: "Transportation",
     summary: "A clearer operational picture of roads, vehicles and incidents from the cameras and systems you already run.",
     description:
-      "Transport operators need to know what is happening on the network while there is still time to respond. Lognira designs vision and monitoring solutions for traffic, vehicles and the infrastructure that supports them.",
+      "Transport operators need to know what is happening on the network while there is still time to respond. Lognira IT designs vision and monitoring solutions for traffic, vehicles and the infrastructure that supports them.",
     image: "industryTransport",
     imageAlt: "AI illustration of a smart highway with traffic data overlays",
     gallery: [
@@ -93,7 +93,7 @@ export const industries: Industry[] = [
     navLabel: "Healthcare",
     summary: "Document-heavy clinical and operational work, handled with care for accuracy and access.",
     description:
-      "Healthcare organizations carry a heavy document and coordination load around care delivery. Lognira designs document intelligence, workflow support and analytics that help administrative and clinical support teams move work without losing the human decision.",
+      "Healthcare organizations carry a heavy document and coordination load around care delivery. Lognira IT designs document intelligence, workflow support and analytics that help administrative and clinical support teams move work without losing the human decision.",
     image: "industryHealthcare",
     imageAlt: "AI illustration of a healthcare operations hub with holographic panels",
     gallery: [
@@ -135,7 +135,7 @@ export const industries: Industry[] = [
     navLabel: "Banking & Finance",
     summary: "Document-heavy financial operations, from invoices and KYC files to claims and review queues.",
     description:
-      "Banks, insurers and financial teams live in documents and controls. Lognira designs extraction, review support and analytics that help those teams process work with a clearer audit trail and fewer retyped fields.",
+      "Banks, insurers and financial teams live in documents and controls. Lognira IT designs extraction, review support and analytics that help those teams process work with a clearer audit trail and fewer retyped fields.",
     image: "industryBanking",
     imageAlt: "AI illustration of a digital banking control room with data ribbons",
     gallery: [
@@ -177,7 +177,7 @@ export const industries: Industry[] = [
     navLabel: "Construction",
     summary: "Tender review, site safety and project visibility for teams delivering physical work.",
     description:
-      "Construction and infrastructure businesses juggle tenders, site safety and progress across many documents and locations. Lognira designs tools that help commercial and site teams see requirements, compliance and safety issues more clearly.",
+      "Construction and infrastructure businesses juggle tenders, site safety and progress across many documents and locations. Lognira IT designs tools that help commercial and site teams see requirements, compliance and safety issues more clearly.",
     image: "industryConstruction",
     imageAlt: "AI illustration of a construction site with blueprint overlays",
     gallery: [
@@ -220,7 +220,7 @@ export const industries: Industry[] = [
     navLabel: "Logistics",
     summary: "Fleet, warehouse and delivery operations with fewer surprises in the plan.",
     description:
-      "Logistics teams balance vehicles, warehouses and customer promises. Lognira designs software and analytics for fleet visibility, routing support, maintenance and the operational measures that keep a network understandable.",
+      "Logistics teams balance vehicles, warehouses and customer promises. Lognira IT designs software and analytics for fleet visibility, routing support, maintenance and the operational measures that keep a network understandable.",
     image: "industryLogistics",
     imageAlt: "AI illustration of a smart warehouse with glowing route paths",
     gallery: [
@@ -262,7 +262,7 @@ export const industries: Industry[] = [
     navLabel: "Retail & E-commerce",
     summary: "Demand, inventory and customer questions handled with a clearer view of what is selling and what is stuck.",
     description:
-      "Retailers and e-commerce teams need to answer customers, stock the right products and see demand before a promotion ends. Lognira designs assistants, forecasting and order workflows that support those decisions.",
+      "Retailers and e-commerce teams need to answer customers, stock the right products and see demand before a promotion ends. Lognira IT designs assistants, forecasting and order workflows that support those decisions.",
     image: "industryRetail",
     imageAlt: "AI illustration of a retail analytics space with insight charts",
     gallery: [
@@ -304,7 +304,7 @@ export const industries: Industry[] = [
     navLabel: "IT & Telecom",
     summary: "Network and infrastructure operations with less noise and a clearer view of what is actually down.",
     description:
-      "IT and telecom teams are accountable for availability. Lognira designs monitoring and assistance that help them see devices, understand alerts and report on the service levels they have committed to.",
+      "IT and telecom teams are accountable for availability. Lognira IT designs monitoring and assistance that help them see devices, understand alerts and report on the service levels they have committed to.",
     image: "industryTelecom",
     imageAlt: "AI illustration of a telecom data centre with network light beams",
     gallery: [

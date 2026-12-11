@@ -14,7 +14,7 @@ export function ContactPage() {
     <>
       <Seo
         title={`Contact Us | ${site.name}`}
-        description="Tell Lognira IT Solutions about your business challenge. The enquiry form validates your details and sends them only when a delivery endpoint is configured."
+        description="Tell Lognira IT about your business challenge. The enquiry form validates your details and sends them only when a delivery endpoint is configured."
         path="/contact"
       />
       <PageHero

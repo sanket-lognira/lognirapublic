@@ -8,7 +8,7 @@ export function TermsPage() {
     <>
       <Seo
         title={`Terms & Conditions | ${site.name}`}
-        description="Terms for using the Lognira IT Solutions website. Solution pages are informational and do not form a contract."
+        description="Terms for using the Lognira IT website. Solution pages are informational and do not form a contract."
         path="/terms"
       />
       <PageHero
@@ -32,7 +32,7 @@ export function TermsPage() {
           </p>
           <h2 className="text-2xl font-semibold text-navy">Intellectual property</h2>
           <p>
-            The design, text and structure of this website are owned by Lognira IT Solutions unless a credit says otherwise. Photographs are used under the licences of their sources, including Unsplash and Pexels. You may not copy the site and present it as your own.
+            The design, text and structure of this website are owned by Lognira IT unless a credit says otherwise. Photographs are used under the licences of their sources, including Unsplash and Pexels. You may not copy the site and present it as your own.
           </p>
           <h2 className="text-2xl font-semibold text-navy">Acceptable use</h2>
           <p>
@@ -40,7 +40,7 @@ export function TermsPage() {
           </p>
           <h2 className="text-2xl font-semibold text-navy">Liability and governing terms</h2>
           <p>
-            The website is provided without a warranty that it will be uninterrupted or error-free. To the extent permitted by applicable law, Lognira IT Solutions is not liable for decisions made solely from illustrative content on these pages. A governing jurisdiction and registered office will be stated here when those details are confirmed. Until then, these terms should be read as website terms only.
+            The website is provided without a warranty that it will be uninterrupted or error-free. To the extent permitted by applicable law, Lognira IT is not liable for decisions made solely from illustrative content on these pages. A governing jurisdiction and registered office will be stated here when those details are confirmed. Until then, these terms should be read as website terms only.
           </p>
           <p>Questions about these terms can be sent through the contact form{site.email ? ` or to ${site.email}` : ""}.</p>
         </Container>

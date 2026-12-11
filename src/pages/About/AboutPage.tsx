@@ -14,7 +14,7 @@ export function AboutPage() {
     <>
       <Seo
         title={`About Us | ${site.name}`}
-        description="Lognira IT Solutions designs intelligent, reliable technology for organizations adopting AI and digital transformation."
+        description="Lognira IT designs intelligent, reliable technology for organizations adopting AI and digital transformation."
         path="/about"
       />
       <PageHero
@@ -31,7 +31,7 @@ export function AboutPage() {
             <p className="eyebrow text-accent">Who we are</p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-navy sm:text-4xl">A partner for practical AI.</h2>
             <p className="mt-5 text-base leading-8 text-muted">
-              Lognira IT Solutions works with organizations that need artificial intelligence, automation, enterprise software and cloud engineering to be useful in daily operations. We design systems around a business problem, a person who owns the outcome, and a definition of what “done” looks like.
+              Lognira IT works with organizations that need artificial intelligence, automation, enterprise software and cloud engineering to be useful in daily operations. We design systems around a business problem, a person who owns the outcome, and a definition of what “done” looks like.
             </p>
             <p className="mt-4 text-base leading-8 text-muted">
               {site.secondaryTagline} Our work covers generative AI, AI agents, document intelligence, computer vision, predictive analytics, custom software and enterprise applications for manufacturing, infrastructure, transport, healthcare, finance, logistics, retail and IT teams.

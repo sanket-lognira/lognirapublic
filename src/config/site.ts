@@ -11,15 +11,15 @@ const socials = [
 ].filter((item): item is { label: string; href: string } => Boolean(item.href));
 
 export const site = {
-  name: "Lognira IT Solutions",
-  shortName: "Lognira",
+  name: "Lognira IT",
+  shortName: "Lognira IT",
   url: (import.meta.env.VITE_SITE_URL || "https://lognira.com").replace(/\/$/, ""),
   tagline: "Building Intelligent Solutions for a Smarter Future.",
   secondaryTagline: "Transforming Business Through AI, Innovation and Technology.",
   positioning:
     "AI Solutions | Intelligent Automation | Enterprise Software | Cloud Engineering | Digital Transformation",
   description:
-    "Lognira IT Solutions empowers businesses through Artificial Intelligence, intelligent automation, enterprise software development and modern cloud technologies. We design and develop scalable digital solutions that simplify complex business challenges, optimize operations and accelerate digital transformation.",
+    "Lognira IT empowers businesses through Artificial Intelligence, intelligent automation, enterprise software development and modern cloud technologies. We design and develop scalable digital solutions that simplify complex business challenges, optimize operations and accelerate digital transformation.",
   email: clean(import.meta.env.VITE_CONTACT_EMAIL),
   phone: clean(import.meta.env.VITE_CONTACT_PHONE),
   address: clean(import.meta.env.VITE_CONTACT_ADDRESS),

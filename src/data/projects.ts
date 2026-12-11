@@ -6,7 +6,7 @@ export const projects: Project[] = [
     title: "AI Invoice Processing",
     summary: "A finance offering that reads supplier invoices and prepares a checked, structured record.",
     overview:
-      "This project describes an invoice-processing solution Lognira designs for finance teams who still receive bills as PDFs and photographs. It covers upload, field capture, tax checks and a record that can be handed to an existing finance system. It is a description of the offering, not a claim about a named customer deployment.",
+      "This project describes an invoice-processing solution Lognira IT designs for finance teams who still receive bills as PDFs and photographs. It covers upload, field capture, tax checks and a record that can be handed to an existing finance system. It is a description of the offering, not a claim about a named customer deployment.",
     image: "solutionInvoice",
     imageAlt: "AI illustration of automated invoice processing",
     focus: ["Vendor and tax identifiers", "Invoice number and date", "Line items", "Tax checks", "Structured handover"],
@@ -22,7 +22,7 @@ export const projects: Project[] = [
     title: "Enterprise AI Copilot",
     summary: "A knowledge assistant for teams who need answers from their own documents and authorized data.",
     overview:
-      "This project describes a copilot Lognira designs for organizations whose procedures and records are hard to search. People ask questions in plain language, work with common office files and stay within their role. It is not presented as a completed deployment for a named client.",
+      "This project describes a copilot Lognira IT designs for organizations whose procedures and records are hard to search. People ask questions in plain language, work with common office files and stay within their role. It is not presented as a completed deployment for a named client.",
     image: "solutionCopilot",
     imageAlt: "AI illustration of an AI business copilot interface",
     focus: ["Document questions", "Authorized data questions", "Draft reports", "Role-based access"],
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     title: "PPE Detection & Workplace Safety",
     summary: "A safety monitoring offering for helmets, vests and related compliance on industrial sites.",
     overview:
-      "This project describes workplace safety monitoring that Lognira designs for plants and construction sites. Supervisors see compliance, snapshots and an alert history. Sample figures used in the product view are demonstration data. This page does not describe a named site deployment.",
+      "This project describes workplace safety monitoring that Lognira IT designs for plants and construction sites. Supervisors see compliance, snapshots and an alert history. Sample figures used in the product view are demonstration data. This page does not describe a named site deployment.",
     image: "solutionPpe",
     imageAlt: "AI illustration of PPE detection technology",
     focus: ["Helmet and vest checks", "Restricted areas", "Alert history", "Compliance view"],
@@ -54,7 +54,7 @@ export const projects: Project[] = [
     title: "AI Tender Analysis",
     summary: "A bid-desk offering that pulls requirements and eligibility out of a tender pack.",
     overview:
-      "This project describes how Lognira helps commercial teams read tender PDFs. Requirements, eligibility and specifications are extracted into a working view and a compliance matrix. The bid decision remains with the team. No customer bid is claimed here.",
+      "This project describes how Lognira IT helps commercial teams read tender PDFs. Requirements, eligibility and specifications are extracted into a working view and a compliance matrix. The bid decision remains with the team. No customer bid is claimed here.",
     image: "solutionTender",
     imageAlt: "AI illustration of tender evaluation technology",
     focus: ["Requirement extraction", "Eligibility review", "Compliance matrix", "Summaries"],
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     title: "AI Network Monitoring",
     summary: "An infrastructure view of device health, availability and the alerts that belong together.",
     overview:
-      "This project describes network monitoring Lognira designs for IT and telecom operations. It covers device discovery, availability, resource pressure and service reporting. It is an offering description, not a report of a live customer network.",
+      "This project describes network monitoring Lognira IT designs for IT and telecom operations. It covers device discovery, availability, resource pressure and service reporting. It is an offering description, not a report of a live customer network.",
     image: "solutionNetwork",
     imageAlt: "AI illustration of network monitoring systems",
     focus: ["Device status", "Resource pressure", "Grouped notifications", "SLA reporting"],
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     title: "Predictive Maintenance",
     summary: "A planning offering that uses equipment history to focus maintenance before a failure sets the schedule.",
     overview:
-      "This project describes predictive maintenance that Lognira designs for asset-heavy operations. Planners see health, anomalies and recommendations they can accept or reject. It does not claim a measured reduction for a named plant.",
+      "This project describes predictive maintenance that Lognira IT designs for asset-heavy operations. Planners see health, anomalies and recommendations they can accept or reject. It does not claim a measured reduction for a named plant.",
     image: "solutionMaintenance",
     imageAlt: "AI illustration of predictive maintenance technology",
     focus: ["Asset health", "Anomalies", "Recommendations", "Maintenance reports"],
@@ -102,7 +102,7 @@ export const projects: Project[] = [
     title: "AI Business Intelligence",
     summary: "An analytics offering that answers business questions with charts people can check.",
     overview:
-      "This project describes a business intelligence copilot Lognira designs for leaders who wait too long for a standard cut of the numbers. Questions, charts, forecasts and exception lists are prepared for review. Illustrative charts are not live customer results.",
+      "This project describes a business intelligence copilot Lognira IT designs for leaders who wait too long for a standard cut of the numbers. Questions, charts, forecasts and exception lists are prepared for review. Illustrative charts are not live customer results.",
     image: "solutionBi",
     imageAlt: "AI illustration of business intelligence dashboards",
     focus: ["Plain-language questions", "Charts", "Forecasts", "Exception lists"],

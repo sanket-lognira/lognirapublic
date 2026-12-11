@@ -51,7 +51,7 @@ export function Header() {
       )}
     >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-        <Link to="/" aria-label="Lognira IT Solutions, home" className="shrink-0 rounded-md">
+        <Link to="/" aria-label="Lognira IT, home" className="shrink-0 rounded-md">
           <Logo light={overlay} />
         </Link>
 

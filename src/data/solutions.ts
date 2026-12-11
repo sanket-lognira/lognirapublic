@@ -9,7 +9,7 @@ export const solutions: Solution[] = [
     description:
       "An intelligent document solution that reads supplier invoices from PDF and image files, checks the fields that matter and prepares a structured record for the finance process.",
     overview:
-      "Accounts teams still receive invoices as attachments. Lognira’s invoice processing solution is designed to capture the vendor, tax identifiers, invoice number and date, line items and tax details, then hold back anything that does not check out. A person approves the exception. Accepted records are ready to hand to the ERP or finance system you already use.",
+      "Accounts teams still receive invoices as attachments. Lognira IT’s invoice processing solution is designed to capture the vendor, tax identifiers, invoice number and date, line items and tax details, then hold back anything that does not check out. A person approves the exception. Accepted records are ready to hand to the ERP or finance system you already use.",
     image: "solutionInvoice",
     imageAlt: "AI illustration of automated invoice processing",
     icon: "invoice",

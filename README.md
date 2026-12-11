@@ -1,6 +1,6 @@
-# Lognira IT Solutions
+# Lognira IT
 
-Corporate website for Lognira IT Solutions. It is a static React single-page application: AI, automation, enterprise software, industries, solutions, projects, insights and a validated contact form. There is no application server.
+Corporate website for Lognira IT. It is a static React single-page application: AI, automation, enterprise software, industries, solutions, projects, insights and a validated contact form. There is no application server.
 
 ## Local development
 

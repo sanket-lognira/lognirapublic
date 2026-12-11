@@ -8,7 +8,7 @@ export function PrivacyPage() {
     <>
       <Seo
         title={`Privacy Policy | ${site.name}`}
-        description="How the Lognira IT Solutions website handles enquiry details. No analytics cookies are set by this site."
+        description="How the Lognira IT website handles enquiry details. No analytics cookies are set by this site."
         path="/privacy"
       />
       <PageHero
@@ -20,7 +20,7 @@ export function PrivacyPage() {
       <article className="bg-white py-16">
         <Container className="max-w-3xl space-y-6 text-base leading-7 text-ink">
           <p>
-            This policy describes the Lognira IT Solutions website. It is an informational notice for people who browse the site or send an enquiry. It does not invent a registered office, a company number or a data-protection registration.
+            This policy describes the Lognira IT website. It is an informational notice for people who browse the site or send an enquiry. It does not invent a registered office, a company number or a data-protection registration.
           </p>
           <h2 className="text-2xl font-semibold text-navy">Enquiry form</h2>
           <p>

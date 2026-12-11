@@ -15,7 +15,7 @@ export function HomePage() {
     <>
       <Seo
         title={`${site.name} | AI, Automation and Enterprise Software`}
-        description="Lognira IT Solutions designs AI, intelligent automation, enterprise software and cloud solutions that simplify operations and accelerate digital transformation."
+        description="Lognira IT designs AI, intelligent automation, enterprise software and cloud solutions that simplify operations and accelerate digital transformation."
         path="/"
       />
       <HeroSection />

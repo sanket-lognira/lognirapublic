@@ -75,7 +75,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-3 px-4 py-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <p>© {year} Lognira IT Solutions. All rights reserved.</p>
+          <p>© {year} Lognira IT. All rights reserved.</p>
           <div className="flex gap-5">
             <Link className="transition hover:text-white" to="/privacy">Privacy Policy</Link>
             <Link className="transition hover:text-white" to="/terms">Terms & Conditions</Link>
