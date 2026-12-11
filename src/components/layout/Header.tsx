@@ -15,6 +15,9 @@ export function Header() {
   const location = useLocation();
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const isHome = location.pathname === "/";
+  const overlay = isHome && !scrolled && !open;
 
   useEffect(() => {
     setOpen(false);
@@ -28,11 +31,28 @@ export function Header() {
     };
   }, [open]);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [location.pathname]);
+
+  const linkIdle = overlay ? "text-white/80 hover:text-white" : "text-ink/85 hover:text-accent";
+  const linkActive = overlay ? "text-white" : "text-accent";
+
   return (
-    <header className="sticky top-0 z-50 border-b border-line/70 bg-white/90 shadow-[0_1px_0_rgb(15_23_42_/_0.02)] backdrop-blur-xl">
-      <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-50 transition duration-300",
+        overlay
+          ? "border-b border-transparent bg-transparent"
+          : "border-b border-line/70 bg-white/95 shadow-[0_1px_0_rgb(15_23_42_/_0.03)] backdrop-blur-xl",
+      )}
+    >
+      <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
         <Link to="/" aria-label="Lognira IT Solutions, home" className="shrink-0 rounded-md">
-          <Logo />
+          <Logo light={overlay} />
         </Link>
 
         <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
@@ -43,7 +63,7 @@ export function Header() {
                   to={item.to}
                   className={cn(
                     "inline-flex items-center gap-1 rounded-md px-3 py-2 text-[13px] font-medium tracking-wide transition",
-                    isCurrent(location.pathname, item.to) ? "text-accent" : "text-ink/85 hover:text-accent",
+                    isCurrent(location.pathname, item.to) ? linkActive : linkIdle,
                   )}
                   aria-haspopup="true"
                 >
@@ -51,7 +71,7 @@ export function Header() {
                   <ChevronDown className="h-3.5 w-3.5 opacity-70" aria-hidden="true" />
                 </Link>
                 <div className="invisible absolute left-0 top-full z-20 w-[36rem] pt-3 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                  <div className="grid grid-cols-2 gap-1 rounded-xl border border-line bg-white p-3 shadow-[0_24px_48px_rgb(15_23_42_/_0.12)] ring-1 ring-navy/5">
+                  <div className="grid grid-cols-2 gap-1 rounded-xl border border-line bg-white p-3 shadow-[0_24px_48px_rgb(15_23_42_/_0.14)] ring-1 ring-navy/5">
                     <Link
                       to={item.to}
                       className="col-span-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-navy hover:bg-mist"
@@ -77,7 +97,7 @@ export function Header() {
                 className={({ isActive }) =>
                   cn(
                     "rounded-md px-3 py-2 text-[13px] font-medium tracking-wide transition",
-                    isActive ? "text-accent" : "text-ink/85 hover:text-accent",
+                    isActive ? linkActive : linkIdle,
                   )
                 }
                 end={item.to === "/"}
@@ -89,12 +109,19 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <ButtonLink to="/contact" className="hidden min-h-11 px-5 py-2.5 sm:inline-flex">
+          <ButtonLink
+            to="/contact"
+            variant={overlay ? "light" : "primary"}
+            className="hidden min-h-11 px-5 py-2.5 sm:inline-flex"
+          >
             Get a Quote
           </ButtonLink>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-line text-navy lg:hidden"
+            className={cn(
+              "inline-flex h-11 w-11 items-center justify-center rounded-md border lg:hidden",
+              overlay ? "border-white/25 text-white" : "border-line text-navy",
+            )}
             aria-expanded={open}
             aria-controls="mobile-navigation"
             onClick={() => setOpen((value) => !value)}

@@ -4,6 +4,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { site } from "@/config/site";
+import { cn } from "@/lib/cn";
 
 function organizationJsonLd() {
   return {
@@ -49,7 +50,7 @@ export function Layout() {
         <script type="application/ld+json">{JSON.stringify(websiteJsonLd())}</script>
       </Helmet>
       <Header />
-      <main id="main" className="flex-1">
+      <main id="main" className={cn("flex-1", location.pathname !== "/" && "pt-[4.75rem]")}>
         <Suspense fallback={<p className="px-4 py-24 text-center text-sm text-muted">Loading page…</p>}>
           <Outlet />
         </Suspense>

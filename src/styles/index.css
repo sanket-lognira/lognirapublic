@@ -92,8 +92,8 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.035em;
-    line-height: 1.12;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
     color: #0b1220;
   }
 

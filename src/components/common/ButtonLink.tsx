@@ -5,8 +5,8 @@ const variants = {
   primary:
     "bg-accent text-white shadow-[0_10px_24px_rgb(37_99_235_/_0.28)] hover:bg-accent-soft",
   secondary:
-    "border border-white/25 bg-white/8 text-white backdrop-blur-sm hover:border-white/40 hover:bg-white/14",
-  light: "bg-white text-navy shadow-[0_10px_24px_rgb(15_23_42_/_0.18)] hover:bg-slate-50",
+    "border border-white/35 bg-white/10 text-white backdrop-blur-sm hover:border-white/55 hover:bg-white/16",
+  light: "bg-white text-navy shadow-[0_12px_28px_rgb(15_23_42_/_0.22)] hover:bg-slate-50",
   ghost: "bg-transparent text-accent hover:bg-blue-50",
   navy: "bg-navy text-white shadow-[0_10px_24px_rgb(11_18_32_/_0.22)] hover:bg-navy-2",
 } as const;

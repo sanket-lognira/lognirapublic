@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { images } from "@/assets/images";
 import { IndustryCard } from "@/components/cards/IndustryCard";
@@ -16,35 +17,52 @@ import { services } from "@/data/services";
 import { solutions } from "@/data/solutions";
 import { whyLognira } from "@/data/technologies";
 
+const pillars = [
+  "AI Solutions",
+  "Intelligent Automation",
+  "Enterprise Software",
+  "Cloud Engineering",
+  "Digital Transformation",
+];
+
 export function HeroSection() {
+  const reduce = useReducedMotion();
+
   return (
-    <section className="relative isolate min-h-[calc(100vh-4.75rem)] overflow-hidden bg-navy text-white">
+    <section className="relative isolate min-h-screen overflow-hidden bg-navy text-white">
       <SafeImage
         src={images.heroGlobe}
         alt=""
         priority
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full scale-105 object-cover object-[center_35%]"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/88 to-navy/45" />
-      <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/30 to-navy/40" />
-      <div className="bg-grid absolute inset-0 opacity-40" />
+      <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(11,18,32,0.96)_0%,rgba(11,18,32,0.88)_42%,rgba(11,18,32,0.55)_68%,rgba(11,18,32,0.35)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(11,18,32,0.92)_0%,rgba(11,18,32,0.35)_38%,rgba(11,18,32,0.45)_100%)]" />
+      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-navy/50 to-transparent" />
 
-      <Container className="relative flex min-h-[calc(100vh-4.75rem)] flex-col justify-center py-20 lg:py-24">
-        <div className="max-w-3xl">
-          <p className="font-display text-sm font-semibold tracking-[0.28em] text-cyan uppercase sm:text-base">
+      <Container className="relative flex min-h-screen flex-col justify-center pb-24 pt-32 lg:pb-28 lg:pt-36">
+        <motion.div
+          className="max-w-4xl"
+          initial={reduce ? false : { opacity: 0, y: 22 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+        >
+          <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-white sm:text-6xl lg:text-7xl">
             Lognira
           </p>
-          <p className="mt-4 max-w-2xl text-xs font-semibold tracking-[0.14em] text-slate-300 uppercase sm:text-sm">
-            {site.positioning}
-          </p>
-          <h1 className="mt-6 text-balance text-4xl font-semibold text-white sm:text-5xl lg:text-6xl xl:text-[4rem]">
+          <p className="mt-3 text-sm font-semibold tracking-[0.28em] text-cyan uppercase">IT Solutions</p>
+
+          <div className="mt-8 h-px w-16 bg-gradient-to-r from-cyan to-accent" aria-hidden="true" />
+
+          <h1 className="mt-8 max-w-3xl text-balance text-3xl font-semibold tracking-tight text-white sm:text-4xl lg:text-5xl lg:leading-[1.12]">
             Building Intelligent Solutions for a Smarter Future.
           </h1>
-          <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-200/95">
+          <p className="mt-6 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
             We empower businesses with Artificial Intelligence, intelligent automation and next-generation software
             solutions that simplify operations, unlock insights and accelerate growth.
           </p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <ButtonLink to="/solutions" variant="light">
               Explore Our Solutions
             </ButtonLink>
@@ -52,7 +70,19 @@ export function HeroSection() {
               Let's Discuss Your Project
             </ButtonLink>
           </div>
-        </div>
+
+          <ul className="mt-12 grid max-w-4xl grid-cols-2 gap-3 border-t border-white/10 pt-8 sm:grid-cols-3 lg:grid-cols-5">
+            {pillars.map((item) => (
+              <li
+                key={item}
+                className="border border-white/10 bg-white/5 px-3 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-slate-200 uppercase"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="sr-only">{site.positioning}</p>
+        </motion.div>
       </Container>
     </section>
   );
@@ -78,20 +108,18 @@ export function IntroSection() {
   ];
 
   return (
-    <section className="bg-surface-sheen py-24">
-      <Container className="grid items-start gap-14 lg:grid-cols-[0.95fr_1.05fr]">
+    <section className="relative bg-white py-24 sm:py-28">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-mist to-transparent" />
+      <Container className="relative grid items-start gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20">
         <SectionHeading
           eyebrow="Who we are"
           title="Technology That Moves Your Business Forward."
           description="At Lognira, we combine technology expertise and innovative thinking to create digital solutions that deliver real business value. From AI-powered automation to enterprise software platforms, we help organizations modernize processes, improve efficiency and stay ahead in an evolving digital world."
         />
-        <div className="grid gap-4">
+        <div className="grid gap-5">
           {points.map((point) => (
-            <article
-              key={point.title}
-              className="flex gap-5 rounded-xl border border-line/80 bg-white/80 p-6 shadow-[0_1px_2px_rgb(15_23_42_/_0.03)] backdrop-blur-sm"
-            >
-              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-navy text-cyan">
+            <article key={point.title} className="flex gap-5 border-l-2 border-accent/80 bg-mist/70 py-5 pl-5 pr-4">
+              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-navy text-cyan">
                 <Icon name={point.icon} className="h-5 w-5" />
               </span>
               <div>
